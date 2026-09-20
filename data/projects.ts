@@ -7,6 +7,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Shadowrun TCG - Digital Card Game in Godot",
+    text: "A digital build of the 1997 Shadowrun trading card game, playable solo against an AI, hotseat, or online with up to four players. The rules engine runs headless and separate from the screen: state is plain data, every change is a recorded Action, and randomness is seeded — so games save, replay, undo and run over the network from the same code. All 500+ printed cards are in the set with their text implemented or ruled on, and a full-screen theatre narrates each shadowrun beat by beat so everyone at the table can follow it. Desktop builds for macOS, Windows and Linux come from the portal page. An unofficial, non-commercial fan work.",
+    linkData: [
+      ["https://srtcg.oglimmer.com/", "Web"]
+    ],
+    techList: "[Godot 4, GDScript, gdUnit4, WebSocket, Python, Nuxt, Vue, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "CP2077 TCG - Online Tabletop for a Cyberpunk Card Game",
     text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag cards around, flip and rotate them, move them between hand, board and trash, and roll dice — every action shows up on the other screen at once. A deck builder lets you browse the card pool and save decks, hands stay hidden from your opponent, and each player sees the board from their own side. Works with a mouse on desktop and with touch on an iPad. An unofficial, non-commercial fan work, not endorsed by CD PROJEKT RED.",
     linkData: [
