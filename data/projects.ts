@@ -7,6 +7,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "CP2077 TCG - Online Tabletop for a Cyberpunk Card Game",
+    text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag cards around, flip and rotate them, move them between hand, board and trash, and roll dice — every action shows up on the other screen at once. A deck builder lets you browse the card pool and save decks, hands stay hidden from your opponent, and each player sees the board from their own side. Works with a mouse on desktop and with touch on an iPad. An unofficial, non-commercial fan work, not endorsed by CD PROJEKT RED.",
+    linkData: [
+      ["https://cp-tcg.oglimmer.com/", "Web"]
+    ],
+    techList: "[Vue 3, Vite, JavaScript, Node.js, Express, Socket.io, WebSocket, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "Wisp - Folder-Based Markdown Note Editor",
     text: "A macOS Markdown editor with Claude wired into it: type a thought into one box and Claude works out which note it belongs in and where, showing a diff you approve before anything is written. Ask a question instead and it answers from the vault alone, citing every file it read. Paste a screenshot and it lands in the vault with a written description; mention a date and it proposes a reminder. Notes stay plain Markdown in a folder you pick — no database, no index, no rendering. Wisp shells out to the claude CLI on your own machine under your own account, so the app itself opens no connection at all.",
     linkData: [
