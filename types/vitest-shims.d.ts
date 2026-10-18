@@ -15,12 +15,17 @@ declare module 'vitest' {
     toEqual: (expected: unknown) => void
     toContain: (expected: string) => void
     toHaveBeenCalledTimes: (times: number) => void
+    toMatchObject: (expected: Record<string, unknown>) => void
+    toBeNull: () => void
+    toHaveLength: (length: number) => void
   }
 
   export const expect: (actual: unknown) => ExpectMatchers
 
   interface Mock {
     (...args: unknown[]): unknown
+    mockResolvedValue: (value: unknown) => Mock
+    mockRejectedValue: (value: unknown) => Mock
     [key: string]: unknown
   }
 
@@ -29,6 +34,8 @@ declare module 'vitest' {
     useFakeTimers: () => void
     useRealTimers: () => void
     advanceTimersByTime: (ms: number) => void
+    stubGlobal: (name: string, value: unknown) => void
+    unstubAllGlobals: () => void
   }
 }
 
@@ -48,14 +55,21 @@ declare module '*.vue' {
 
 declare module '@vue/test-utils' {
   interface MountOptions {
+    props?: Record<string, unknown>
     global?: {
       stubs?: Record<string, unknown>
       directives?: Record<string, unknown>
     }
   }
+  interface DOMWrapper {
+    attributes: (name: string) => string | undefined
+  }
   interface VueWrapper {
     text: () => string
+    find: (selector: string) => DOMWrapper
+    findAll: (selector: string) => DOMWrapper[]
   }
   export function mount<T>(component: T, options?: MountOptions): VueWrapper
+  export function flushPromises(): Promise<void>
 }
 

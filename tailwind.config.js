@@ -27,6 +27,11 @@ export default {
           500: '#9b8f79',
           700: '#6d6350',
         },
+        // Semantic status colors (muted to sit in the warm palette)
+        status: {
+          up: '#9cc58a',
+          down: '#e0705a',
+        },
         // Single locked accent: marigold (wool by lamplight)
         marigold: {
           300: '#f6cd73',

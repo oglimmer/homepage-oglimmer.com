@@ -101,6 +101,14 @@
         </NuxtLink>
       </div>
 
+      <!-- Live status of my services, from Status Tacos -->
+      <TacosStatus
+        v-if="liveStatus"
+        class="mt-10"
+        :api-url="liveStatus.apiUrl"
+        :page-url="liveStatus.pageUrl"
+      />
+
       <!-- Featured project -->
       <NuxtLink
         v-if="featured"
@@ -282,6 +290,7 @@ onBeforeUnmount(() => {
 
 const featured = computed(() => allProjects[0])
 const rest = computed(() => allProjects.slice(1, 6))
+const liveStatus = allProjects.find(p => p.liveStatus)?.liveStatus
 
 const k8sPortalItemsPreview = computed(() => allK8sPortalItems.slice(0, 3))
 

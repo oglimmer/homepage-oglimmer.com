@@ -11,6 +11,14 @@
       </p>
     </header>
 
+    <!-- Live status of my services, from Status Tacos -->
+    <TacosStatus
+      v-if="liveStatus"
+      class="mb-6"
+      :api-url="liveStatus.apiUrl"
+      :page-url="liveStatus.pageUrl"
+    />
+
     <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       <article
         v-for="(project, i) in projects"
@@ -84,4 +92,6 @@
 
 <script setup lang="ts">
 import { projects, legacyProjects, parseTechList } from '~/data/projects'
+
+const liveStatus = projects.find(p => p.liveStatus)?.liveStatus
 </script>

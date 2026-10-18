@@ -3,6 +3,7 @@ export interface Project {
   text: string
   linkData: [string, string][]
   techList?: string
+  liveStatus?: { apiUrl: string, pageUrl: string }
 }
 
 export const projects: Project[] = [
@@ -186,7 +187,11 @@ export const projects: Project[] = [
       ["https://tacos.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/status-tacos/", "source code"]
     ],
-    techList: "[Java, Spring Boot, JPA, Vue.js]"
+    techList: "[Java, Spring Boot, JPA, Vue.js]",
+    liveStatus: {
+      apiUrl: "https://tacos.oglimmer.com/api/v1/public/oliz/status",
+      pageUrl: "https://tacos.oglimmer.com/oliz/status"
+    }
   },
   {
     title: "Deep Digest RSS - AI-Powered News Reader",
