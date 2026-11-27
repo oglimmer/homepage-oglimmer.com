@@ -8,8 +8,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Sprawl Syndicate - Turn-Based Multiplayer Turf War",
+    text: "An online turf war for six bosses on an 8x8 city. Hire crews, take blocks, raid and fight rivals, and keep the police off your back as chaos rises. All humans plan at the same time, then the turn resolves in a fixed order. Empty seats go to computer bosses at four skill levels. Rules follow a 1996 turn-based classic via a clean-room spec, checked by a parity test that replays recorded games roll by roll.",
+    linkData: [
+      ["https://sprawl.oglimmer.com/", "Web"]
+    ],
+    techList: "[Go, chi, PostgreSQL, Server-Sent Events, Vue 3, Pinia, TypeScript, Vite, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "Shadowrun TCG - Digital Card Game in Godot",
-    text: "A digital build of the 1997 Shadowrun trading card game, playable solo against an AI, hotseat, or online with up to four players. The rules engine runs headless and separate from the screen: state is plain data, every change is a recorded Action, and randomness is seeded — so games save, replay, undo and run over the network from the same code. All 500+ printed cards are in the set with their text implemented or ruled on, and a full-screen theatre narrates each shadowrun beat by beat so everyone at the table can follow it. Desktop builds for macOS, Windows and Linux come from the portal page. An unofficial, non-commercial fan work.",
+    text: "A digital build of the 1997 Shadowrun trading card game, playable solo against an AI, hotseat, or online with up to four players. The headless rules engine records every change as an Action with seeded randomness, so games save, replay, undo and run over the network from one code base. All 500+ printed cards are in, and a full-screen theatre narrates each run. An unofficial, non-commercial fan work.",
     linkData: [
       ["https://srtcg.oglimmer.com/", "Web"]
     ],
@@ -17,7 +25,7 @@ export const projects: Project[] = [
   },
   {
     title: "CP2077 TCG - Online Tabletop for a Cyberpunk Card Game",
-    text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag cards around, flip and rotate them, move them between hand, board and trash, and roll dice — every action shows up on the other screen at once. A deck builder lets you browse the card pool and save decks, hands stay hidden from your opponent, and each player sees the board from their own side. Works with a mouse on desktop and with touch on an iPad. An unofficial, non-commercial fan work, not endorsed by CD PROJEKT RED.",
+    text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag, flip and rotate cards, move them between hand, board and trash, and roll dice. A deck builder saves decks, hands stay hidden, and each player sees the board from their own side. Works with mouse or iPad touch. An unofficial fan work, not endorsed by CD PROJEKT RED.",
     linkData: [
       ["https://cp-tcg.oglimmer.com/", "Web"]
     ],
@@ -25,7 +33,7 @@ export const projects: Project[] = [
   },
   {
     title: "Wisp - Folder-Based Markdown Note Editor",
-    text: "A macOS Markdown editor with Claude wired into it: type a thought into one box and Claude works out which note it belongs in and where, showing a diff you approve before anything is written. Ask a question instead and it answers from the vault alone, citing every file it read. Paste a screenshot and it lands in the vault with a written description; mention a date and it proposes a reminder. Notes stay plain Markdown in a folder you pick — no database, no index, no rendering. Wisp shells out to the claude CLI on your own machine under your own account, so the app itself opens no connection at all.",
+    text: "A macOS Markdown editor with Claude wired in: type a thought and Claude works out which note it belongs in, showing a diff you approve before anything is written. Ask a question and it answers from the vault alone, citing every file it read. Pasted screenshots get a written description. Notes stay plain Markdown in a folder you pick, and Wisp shells out to the claude CLI under your own account.",
     linkData: [
       ["https://oglimmer.github.io/wisp-homepage/", "Web"],
       ["https://github.com/oglimmer/wisp", "source code"]
@@ -43,7 +51,7 @@ export const projects: Project[] = [
   },
   {
     title: "ID5 IRL Attendance App",
-    text: "A web app for collecting attendee information ahead of company offsites (\"IRLs\"). Admins (IRL team) configure an event once; employees sign in with Google SSO (restricted to @oglimmer.com) and submit attendance + travel details via a form with conditional logic. The app tracks non-responders, sends invitations + tz-aware reminders over email or Slack, logs all activity, and exports responses. Events can carry a cover image, and the admin activity timeline is filterable by participant vs. admin actions.",
+    text: "A web app for collecting attendee information ahead of company offsites. Admins configure an event once; employees sign in with Google SSO and submit attendance and travel details through a form with conditional logic. The app tracks non-responders, sends invitations and time-zone-aware reminders over email or Slack, logs all activity in a filterable timeline, and exports responses.",
     linkData: [
       ["https://irl-planner.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/irl-planner-pro", "source code"]
@@ -61,7 +69,7 @@ export const projects: Project[] = [
   },
   {
     title: "Trivia - Real-Time Multiplayer Trivia Game",
-    text: "A mobile-first, real-time trivia game where players upload a photo and a question, the host runs the round, everyone answers live, and scores are revealed with a podium finish. Live updates via WebSocket, time-bonus scoring, scheduled-start games, and optional magic-link email login so players can rejoin from any device.",
+    text: "A mobile-first, real-time trivia game: players upload a photo and a question, the host runs the round, everyone answers live over WebSocket, and scores end in a podium finish. Points are a base per question type plus a time bonus. A Company Consensus mode has teams guess the most popular survey answer instead; games can have a scheduled start, and magic-link email login lets players rejoin from any device.",
     linkData: [
       ["https://trivia.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/trivia", "source code"]
@@ -70,7 +78,7 @@ export const projects: Project[] = [
   },
   {
     title: "Plugin Skill Hosting - Claude Code Plugin Marketplace",
-    text: "A self-hosted, token-gated Claude Code plugin marketplace for organizations to share plugins and skills. Authors edit skills via the web UI or a built-in MCP server, and the backend materialises every change into a bare git repo served over smart HTTP so updates are instantly available to every Claude Code user in the org.",
+    text: "A self-hosted, token-gated Claude Code plugin marketplace for organizations to share plugins and skills. Authors edit skills in the web UI or a built-in MCP server; each change is committed from Postgres into a bare git repo served over smart HTTP, so it reaches every Claude Code user in the org at once. Versions bump automatically, deletes are soft, and an optional audit checks skills via the Anthropic API.",
     linkData: [
       ["https://ai-plugins.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/plugin-skill-hosting", "source code"]
@@ -79,7 +87,7 @@ export const projects: Project[] = [
   },
   {
     title: "NIST Randomness Beacon - Verifiable Dice Rolls",
-    text: "A single-page Vue 3 app that turns a public NIST beacon pulse plus a user-chosen seed into a SHA-256 hash and maps it to fair dice rolls. Anyone can re-fetch the same pulse and recompute the hash to verify the result — no trust required.",
+    text: "A single-page Vue 3 app, no build step, that turns a public NIST beacon pulse plus a user-chosen seed like '6d6' or 'label#2d20' into a SHA-256 hash and maps it to fair dice rolls, with rejection sampling so every face is equally likely. The pulse does not exist before the draw and is archived and signed by NIST after it, so anyone can re-fetch it and recompute the hash to verify the result, no trust required.",
     linkData: [
       ["https://oglimmer.github.io/nist-random/", "Web"],
       ["https://github.com/oglimmer/nist-random", "source code"]
@@ -88,7 +96,7 @@ export const projects: Project[] = [
   },
   {
     title: "Video Nicer - Video to MP4 Converter for macOS",
-    text: "A native macOS app that converts video files to MP4 using ffmpeg. Supports drag-and-drop, right-click Finder context menu, and \"Open With\" integration. Includes a Finder extension for seamless conversion without opening a separate window.",
+    text: "A native SwiftUI app for macOS that converts WebM, MOV, AVI, WMV and MPEG files to MP4 with ffmpeg: H.264 at CRF 23, AAC audio at 192 kbps and the faststart flag for web streaming, with the output saved next to the original. Drop a file on the window, use 'Open With', or right-click it in Finder, where a Finder extension adds 'Convert to MP4' that opens the app, converts and closes it again.",
     linkData: [
       ["https://github.com/oglimmer/macos-webpm-video-convert", "source code"]
     ],
@@ -96,7 +104,7 @@ export const projects: Project[] = [
   },
   {
     title: "Coffee Diary - Espresso Brewing Tracker",
-    text: "A web app for espresso enthusiasts to record beans, equipment, brewing parameters, and tasting notes. Log detailed brewing sessions, maintain inventories of coffee beans and filters, and refine your workflow over time.",
+    text: "A web app for espresso enthusiasts to record beans, equipment, brewing parameters and tasting notes. Each diary entry logs temperature, grind size, input and output weight, brew time, a 1 to 5 star rating and notes, and entries can be filtered by coffee, sieve, date or rating. Beans and sieves are kept as a personal inventory, each account sees only its own data, and sign-in runs through OIDC.",
     linkData: [
       ["https://coffee.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/coffee-diary", "source code"]
@@ -105,7 +113,7 @@ export const projects: Project[] = [
   },
   {
     title: "Easy Host K8s - Simple Web Content Hosting",
-    text: "A simple web content hosting service. Upload HTML and other files via API, and serve them on unique URLs. Built with a cloud-native architecture, designed for Kubernetes deployment.",
+    text: "A simple web content hosting service: upload HTML or a ZIP of files through the web UI, the REST API or a built-in MCP server, and each upload is served on its own URL. Content can be locked with a passphrase: its files are then encrypted at rest with Argon2id and XChaCha20-Poly1305, and visitors must enter it first. The MCP endpoint has its own OAuth 2.1 server, so AI clients connect with just the URL.",
     linkData: [
       ["https://content.oglimmer.com/login", "Web"],
       ["https://github.com/oglimmer/easy-host-k8s", "source code"]
@@ -114,7 +122,7 @@ export const projects: Project[] = [
   },
   {
     title: "git-ls - Git-Aware Directory Listing",
-    text: "A command-line utility that enhances the standard ls command by displaying directory listings with integrated git repository status information. Shows permissions, modification times, and color-coded indicators for staged changes, unstaged modifications, and untracked files.",
+    text: "A Python command-line tool that lists the subdirectories of a folder like 'ls -l', plus a git status column. For each repo it runs 'git status --porcelain' and shows counts of staged changes, unstaged modifications and untracked files next to permissions and modification times; clean repos are green, repos with changes yellow, and folders that are not repos get a dash. Installs via a Homebrew tap.",
     linkData: [
       ["https://github.com/oglimmer/git-ls", "source code"]
     ],
@@ -122,7 +130,7 @@ export const projects: Project[] = [
   },
   {
     title: "zed-crypt - Transparent Encryption for Zed Editor",
-    text: "Enables transparent encryption for the Zed editor. Edit encrypted .cpt files as if they were plaintext while they stay encrypted on disk. Decrypts files to a temporary location, opens them in Zed, monitors for changes, and re-encrypts automatically when saved.",
+    text: "A small Go CLI that adds transparent encryption to the Zed editor: edit .cpt files as plaintext while they stay encrypted on disk. 'zed-crypt edit' decrypts the file to a temporary directory, opens it with 'zed --wait', checks for changes every 500 ms, re-encrypts on each save and removes the temp file when Zed closes the buffer. Files use the ccrypt format, so the ccrypt CLI can still read them.",
     linkData: [
       ["https://github.com/oglimmer/zed-crypt", "source code"]
     ],
@@ -130,7 +138,7 @@ export const projects: Project[] = [
   },
   {
     title: "Boardwalk Billionaire - Property Trading Board Game",
-    text: "A digital board game where you compete against three AI opponents on a 40-space board. Buy properties, collect rent, build houses and hotels, and negotiate trades to become the last player standing.",
+    text: "A multiplayer property trading board game for up to four players: humans meet in a lobby and AI opponents fill the empty seats. Buy properties on the 40-space board, collect rent, build houses and hotels, take mortgages, trade with other players and draw from 13 kinds of fortune cards until one player is left standing. A Spring Boot backend keeps all players in sync over WebSocket (STOMP).",
     linkData: [
       ["https://boardwalk-billionaire.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/boardwalk-billionaire", "source code"]
@@ -139,7 +147,7 @@ export const projects: Project[] = [
   },
   {
     title: "git-llm - AI Commit Message Helper",
-    text: "A Git extension that generates AI-powered commit messages using Simon Willison's llm CLI. Stage your changes, run git llm, and review the generated message before committing.",
+    text: "A Git extension that writes commit messages with AI, using Simon Willison's llm CLI or Claude Code in headless mode. Stage your changes and run 'git llm': it sends the staged diff, the file list and the last five commit messages so the result matches the repo's style, then lets you commit, edit or abort. Flags pick the backend and model or skip the prompt, and it warns when a diff runs past 5,000 lines.",
     linkData: [
       ["https://github.com/oglimmer/git-llm-commit-message-helper", "source code"]
     ],
@@ -147,7 +155,7 @@ export const projects: Project[] = [
   },
   {
     title: "Coffee Kcal Calculator",
-    text: "A simple web app to calculate the calories in your coffee drinks. Track your daily coffee intake and make informed choices about your caffeine habits.",
+    text: "A small web app that calculates the calories in a coffee drink. Enter grams of milk, cream, oat milk, sugar and vanilla pea drink, and it adds them up from fixed per-gram values (0.67 kcal for milk, 3.87 for sugar, for example) into one total that updates as you type. The interface comes in six languages, English, German, French, Spanish, Japanese and Korean, and it runs entirely in the browser on GitHub Pages.",
     linkData: [
       ["https://oglimmer.github.io/coffee-kcal-calc/", "Web"],
       ["https://github.com/oglimmer/coffee-kcal-calc/", "source code"]
@@ -156,7 +164,7 @@ export const projects: Project[] = [
   },
   {
     title: "Cybernight - Multiplayer Card Game",
-    text: "A cyberpunk-themed multiplayer card game focused on resource management. Play against others in a neon-lit future where strategy and card play determine your success.",
+    text: "A cyberpunk deck-building card game for several players. As a fixer you buy cards from a shared market, recruit runners with combat, stealth, cyber and overcome skills, equip them and send them on multi-step jobs for cash and fame, while rising alert taxes your earnings. Turns build up over time and run out after 250; in Idle Mode players drop in and out, while Table Mode passes spent turns to rivals.",
     linkData: [
       ["https://cybernight.oglimmer.com", "Web"]
     ],
@@ -164,7 +172,7 @@ export const projects: Project[] = [
   },
   {
     title: "Picz2 - Image Sharing System",
-    text: "A private photo sharing platform for vacation memories. Share with friends without social media hassle. Features slideshow mode with audio narration. No accounts needed for viewers.",
+    text: "A private photo and video gallery for vacation memories, shared with friends by link instead of social media; viewers need no account. Slideshows can carry recorded audio narration. The iOS app syncs in the background over TUS resumable uploads, a worker pod builds thumbnails and HEIC and video derivatives, and each album is stored in S3: the instance's MinIO under a per-user quota, or your own bucket.",
     linkData: [
       ["https://picz2.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/picz2", "source code"]
@@ -173,7 +181,7 @@ export const projects: Project[] = [
   },
   {
     title: "Video-Msg - Screen Recording Platform",
-    text: "A full stack web application for sending screen recordings with audio commentary. Built with modern frameworks featuring a Vue 3 SPA frontend and a Spring Boot REST API backend.",
+    text: "A browser tool for sending screen recordings with spoken commentary. It captures the screen with getDisplayMedia, mixes system audio and microphone via the Web Audio API, records with MediaRecorder, shows a preview, then uploads and hands back a share link. A Go backend (chi, MariaDB) re-encodes each video to VP9/Opus WebM with ffmpeg and streams it with range requests; it replaced the original Spring Boot API.",
     linkData: [
       ["https://vmsg.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/video-msg", "source code"]
@@ -182,7 +190,7 @@ export const projects: Project[] = [
   },
   {
     title: "Status Tacos - HTTP Monitoring & Alerting",
-    text: "A comprehensive HTTP monitoring and alerting system. Monitor your websites and APIs with real-time status checks, uptime tracking, and instant notifications when services go down.",
+    text: "Calls your URLs every 15 seconds to 1 hour and alerts by email, webhook, Microsoft Teams or iPhone push when one goes down, plus the all-clear when it is back. Up rules match a status code or body regex or a Prometheus metric range. A dashboard shows uptime for 24 hours to 90 days, each tenant gets a branded public status page, Grafana reads it as a data source, and a peer server confirms outages.",
     linkData: [
       ["https://tacos.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/status-tacos/", "source code"]
@@ -195,7 +203,7 @@ export const projects: Project[] = [
   },
   {
     title: "Deep Digest RSS - AI-Powered News Reader",
-    text: "An intelligent RSS feed reader powered by AI and LLM technology. Automatically summarizes and digests news articles, helping you stay informed without information overload.",
+    text: "An RSS reader that reads the articles first: the Spring Boot backend polls feeds and queues new items, and a Python scraper downloads each full page and has an LLM (OpenAI, e.g. gpt-4o-mini) write a summary and an interest score. The Vue frontend sorts the day's news into morning, afternoon and night, with voting. A daily digest goes to Discord, and an MCP server behind OAuth 2.1 lets AI agents search the news.",
     linkData: [
       ["https://news.oglimmer.com/", "Web"],
       ["https://github.com/oglimmer/deep-digest-rss/", "source code"]
@@ -204,7 +212,7 @@ export const projects: Project[] = [
   },
   {
     title: "Renovate Initializr - an easy way to start with Renovate Bot",
-    text: "A small web app that helps you create a clear, best‑practice renovate.json without reading the entire Renovate docs. Pick your preferences, preview the JSON live, and download the file for your repo.",
+    text: "A web app that builds a best-practice renovate.json without reading the entire Renovate docs: pick schedule, timezone, PR limits, automerge and grouping per package manager, watch the JSON update live, and download it. A Spring Boot backend asks DeepSeek for feedback on the config, a GET endpoint returns the same JSON for curl and CI, and a dashboard compares the configs of your GitHub or GitLab repos.",
     linkData: [
       ["https://renovate.oglimmer.com", "Web"],
       ["https://github.com/oglimmer/start-renovate", "source code"]
@@ -213,7 +221,7 @@ export const projects: Project[] = [
   },
   {
     title: "Recipes - Recipe Collection Website",
-    text: "A modern, beautiful recipe collection website with photo galleries. Features responsive mobile/desktop design, fast Nuxt routing, and automatic GitHub Pages deployment.",
+    text: "A static Nuxt 4 site with nine recipes: American food rebuilt from what a German supermarket stocks, next to German dishes like Buletten. Each recipe is filed by origin (e.g. 'US → DE'), by the heat it asks of the pan and by its one non-negotiable rule. Quantities are stored as metric/US pairs, so one switch rewrites every amount. Text switches between English and German, and pushes deploy to GitHub Pages.",
     linkData: [
       ["https://oglimmer.github.io/recipes/", "Web"],
       ["https://github.com/oglimmer/recipes/", "source code"]
@@ -222,7 +230,7 @@ export const projects: Project[] = [
   },
   {
     title: "Traefik OIDC Auth Plugin",
-    text: "A Traefik middleware plugin that adds OpenID Connect (OIDC) authentication capabilities to your reverse proxy. Secure your services with OAuth2/OIDC authentication flows.",
+    text: "A Traefik v3 middleware plugin that puts OpenID Connect login in front of any route. It discovers the provider's endpoints (with a local fallback file), handles callback and logout, verifies RS256 ID tokens against the JWKS, and refreshes access tokens silently within a fixed session length. Access can be limited to listed emails or groups, Basic Auth works as an alternative, and sessions live in memory or Redis.",
     linkData: [
       ["https://github.com/oglimmer/traefik-plugin-auth-oidc", "source code"]
     ],
@@ -230,13 +238,13 @@ export const projects: Project[] = [
   },
   {
     title: "Spring REST API tutorial",
-    text: "A tutorial on how to build a REST API with Spring Boot for beginners",
+    text: "A beginner tutorial in eight chapters that builds the dice game Kniffel as a Spring Boot REST API; basic programming skills in any language are enough. It starts with installing Java, an IDE and Docker and a project from start.spring.io, then adds REST endpoints, Swagger and service layers, curl, Postman and a small Vue client, tests and HTTP status codes, and Postgres via Spring Data JPA.",
     linkData: [["https://github.com/oglimmer/java-spring-boot-class/", "Read the tutorial"]],
     techList: "[Spring, Java, REST, Vue, Bash, JPA, Postgres, Docker]"
   },
   {
     title: "Picture Sharing Z",
-    text: "A vacation photo sharing app for iPhone",
+    text: "A SwiftUI iPhone app for sharing vacation photos. You log in via OAuth2 against Keycloak, create albums, pick photos with PhotosPicker and upload them, then send the album link through the share sheet or open it at picz.oglimmer.com. Albums can be split into sections with descriptions and carry a MapKit map whose position you save. The Spring Boot backend reads EXIF data and resizes images in a job queue.",
     linkData: [
       ["https://picz.oglimmer.com", "Web"],
       ["https://apps.apple.com/app/picture-sharing-z/id6462514741", "App Store"]
@@ -245,7 +253,7 @@ export const projects: Project[] = [
   },
   {
     title: "perf-test - System Performance Benchmarking Tool",
-    text: "A performance benchmarking tool that evaluates CPU and disk I/O performance. Features multi-threaded prime number calculations for CPU testing and filesystem read/write speed assessments.",
+    text: "A Go command-line tool that loads a machine until Ctrl+C and prints CPU and disk throughput every few seconds. CPU threads (cores minus one by default) count the primes up to 10 million in a loop and report primes per second. The disk test allocates up to 90% of available memory (from /proc/meminfo or vm_stat) in 100 MB chunks, writes it as random data to a temp file, reads it back and reports MB/s.",
     linkData: [
       ["https://github.com/oglimmer/perf-test", "source code"]
     ],
@@ -253,7 +261,7 @@ export const projects: Project[] = [
   },
   {
     title: "Karel the Bot",
-    text: "A simple Karel the bot engine and UI implemented in JavaScript for HTML",
+    text: "A Karel the Robot engine in plain JavaScript, with a browser UI and a Node CLI. Programs use a small language: move, turnleft, pickup and drop, if/else, repeat n-times or until a condition, and learn to define new commands. A hand-written tokenizer and AST builder run them on a grid with walls, packages and a house; conditions test walls, direction, home and random. The Vue web UI animates a pixel-art robot.",
     linkData: [
       ["https://oglimmer.github.io/karel-robot-js/", "play"],
       ["https://github.com/oglimmer/karel-robot-js", "source code"]
@@ -262,7 +270,7 @@ export const projects: Project[] = [
   },
   {
     title: "Discord Bot for BlackJack",
-    text: "A Discord bot to play BlackJack with friends",
+    text: "A Discord bot for playing BlackJack with friends through slash commands: /play places a bet from $1 to $1000, /hit, /stand, /double, /split and /insurance play the hand, and /score and /highscore show the standings. The TypeScript bot (discord.js) has no game rules of its own; it calls the BlackJack REST API and keeps each user's player, deck and bet ids in SQLite. Terraform deploys it to AWS ECS Fargate.",
     linkData: [
       ["https://discord.gg/FwDFmBtFmr", "Join Discord"],
       ["https://github.com/oglimmer/discord-bot-bj", "source code"],
@@ -272,13 +280,13 @@ export const projects: Project[] = [
   },
   {
     title: "OCPP Chargepoint Simulator",
-    text: "A scriptable OCPP Chargepoint Simulator for OCPP 1.6J.",
+    text: "A scriptable OCPP 1.6J chargepoint simulator in TypeScript, built to make the protocol easy to learn without hiding details. Run it in batch mode with a JavaScript file that boots, authorizes and runs charging sessions, or drive it via a REST API with a Vue HTML frontend. Supports ws:// and wss:// with mTLS client certificates, FTP diagnostics uploads, firmware updates and CSR signing from the 1.6 security profile.",
     linkData: [["https://github.com/oglimmer/scriptable-ocpp-chargepoint-simulator", "source code"]],
     techList: "[TypeScript, Nodejs, Websockets, OCPP, FTP]"
   },
   {
     title: "Simple Build Server",
-    text: "A lightweight, containerized build server written in Go. Triggers builds instantly via API or web dashboard with bearer token auth and bcrypt-hashed credentials.",
+    text: "A lightweight, containerized build server in Go that replaced an older Apache/CGI/bash setup. Builds start instantly via API or a Bootstrap dashboard, and a new trigger cancels any running build of the same app. Each app is a folder with a build.sh and optional test.sh; the server keeps their logs and JSON build state. The API uses bearer tokens, the dashboard Basic Auth, both bcrypt-hashed, and it runs as non-root.",
     linkData: [
       ["https://github.com/oglimmer/simple-build-server", "source code"],
       ["/blog/rewriting-simple-build-server-in-go", "blog post"]
@@ -287,7 +295,7 @@ export const projects: Project[] = [
   },
   {
     title: "Linky",
-    text: "A bookmark management system for organizing, searching, and tracking web links with tagging, full-text search, and RSS feed monitoring.",
+    text: "A bookmark manager for organizing, searching and tracking web links, with hierarchical tags, MariaDB full-text search and RSS feed monitoring. New links get title, favicon and system tags resolved automatically. A Go backend serves a Vue 3 SPA with OIDC login, and an MCP endpoint with its own OAuth 2.1 server lets AI clients search, create and tag bookmarks. A Firefox extension archives pages via Linky.",
     linkData: [
       ["https://www.linky1.com", "go to linky"],
       ["https://github.com/oglimmer/linky", "source code"]],
@@ -295,7 +303,7 @@ export const projects: Project[] = [
   },
   {
     title: "BlackJack REST API / JavaScript playground",
-    text: "A REST API providing BlackJack (playable via JavaScript)",
+    text: "A BlackJack game served as a REST API in C++20 with oat++, with Swagger/OpenAPI docs and a highscore list. Clients create a player and a 6-deck shoe, then bet, hit, stand, double, split or take insurance via HTTP; a bash script plays it with curl and jq. The browser playground uses the Ace editor and a generated JavaScript client: write bet() and command() functions, run 100 rounds or forever, watch the stats.",
     linkData: [
       ["https://bj.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/blackjack-rest-api", "source code"],
@@ -304,7 +312,7 @@ export const projects: Project[] = [
   },
   {
     title: "Mathematical Function parser library (C++) and REST API",
-    text: "Library parsing and resolving mathematical functions like 'sin(pi)*3^(2+1)' and a REST API providing this service to the public internet.",
+    text: "A C++20 library parsing and resolving mathematical functions like 'sin(pi)*3^(2+1)': + - * / ^ and parentheses, sqrt, log, logten, sin, cos, tan and their inverses, the constants pi and e, and named variables. A finite state machine tokenizes the input into an AST that is then evaluated. Built with CMake, Conan and doctest; a separate oat++ REST API with Swagger docs offers it to the public internet.",
     linkData: [
       ["https://math.oglimmer.com/", "web ui"],
       ["https://github.com/oglimmer/math_parser_cpp", "parser code"],
@@ -314,7 +322,7 @@ export const projects: Project[] = [
   },
   {
     title: "Mathematical Function parser library (Java)",
-    text: "Library parsing and resolving mathematical functions like 'sin(pi)*3^(2+1)'",
+    text: "A Java library parsing and resolving mathematical functions like 'sin(pi)*3^(2+1)'. It handles + - * / ^ and parentheses, sqrt, log (base 2), logten, sin, cos, tan, asin, acos and atan, the constants pi and e, and any variable name, with values passed as arguments. It ships its own generic finite state machine framework that drives the lexical analysis; the tokens are then turned into an AST and evaluated.",
     linkData: [
       ["https://github.com/oglimmer/math-parser", "source code"],
     ],
@@ -322,7 +330,7 @@ export const projects: Project[] = [
   },
   {
     title: "Code Your Restaurant",
-    text: "A JavaScript coding game",
+    text: "An online multiplayer coding game: write the management logic of a restaurant chain in JavaScript and compete against all other players in a simulated year every 15 minutes. Your code leases property, hires waiters and chefs, buys ingredients and sets menu prices, while guests pick restaurants weighted by appeal. Player code runs in Rhino inside a sandboxed Java engine; rules are Groovy scripts, data in CouchDB.",
     linkData: [
       ["https://www.codeyourrestaurant.com/", "play"],
       ["https://github.com/oglimmer/cyc", "source code"],
@@ -331,7 +339,7 @@ export const projects: Project[] = [
   },
   {
     title: "Lunchy",
-    text: "Corporate lunch information system",
+    text: "A corporate lunch information system that keeps track of lunch locations near offices. Each community gets its own subdomain with offices, tagged locations, pictures and reviews that record rating, travel and on-site time. A finder suggests where to eat today by tags, lunch partners, maximum turnaround time and minimum rating, or picks a random spot. Java with Jersey, jOOQ, Liquibase and MySQL; AngularJS frontend.",
     linkData: [
       ["https://lunchylunch.com/", "go to lunchy"],
       ["https://lunchylunch.com/", "source code"],
@@ -340,7 +348,7 @@ export const projects: Project[] = [
   },
   {
     title: "Junta Online",
-    text: "A classic board game played asynchronously via email. Source code is not publicly available due to the licensed nature of the original board game.",
+    text: "A classic board game played asynchronously via email: players take roles in the government of a banana republic and compete through elections, budgets, assassinations and putsches. Each turn emails the next player, who can also message others. Built with Spring Boot, JSP and a state machine of over 30 game phases. Source code is not publicly available due to the licensed nature of the original board game.",
     linkData: [
       ["https://junta-online.net/", "play"],
     ],
@@ -348,7 +356,7 @@ export const projects: Project[] = [
   },
   {
     title: "Yet Another Tower Defense Game",
-    text: "A multiplayer tower-defense fantasy combat game",
+    text: "A two-player fantasy combat game on a 19x9 hex grid. Each side deploys swordsmen, an archer, a wizard and a ram, which march along three roads toward a central castle, fighting ranged and melee battles; whoever holds the castle after five turns wins. Play a friend or a computer opponent, with live updates over WebSockets. A built-in MCP server lets AI clients create, join and play games. Spring Boot backend.",
     linkData: [
       ["https://td.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/yatdg", "source code"],
@@ -357,7 +365,7 @@ export const projects: Project[] = [
   },
   {
     title: "Citybuilder",
-    text: "A card-based multiplayer online board game with real-time competitive gameplay",
+    text: "A card-based multiplayer online board game with real-time competitive gameplay. Each month players bid in auctions for building cards such as shops, restaurants or criminal businesses, place them on a shared city map and collect rent that depends on neighbouring fields. The richest player wins. Node.js server with Socket.IO and CouchDB, HTML5 Canvas client built with Vite, in English and German.",
     linkData: [
       ["https://cb.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/citybuilder", "source code"],
@@ -366,7 +374,7 @@ export const projects: Project[] = [
   },
   {
     title: "Told you so!",
-    text: "A web app to document predictions with tamper-proof timestamps, preserving evidence of your foresight.",
+    text: "A web app to document predictions with tamper-proof timestamps, preserving evidence of your foresight. Write down what nobody believes yet; the server stores it with an unmodifiable creation date and returns a permanent link. Registered users also get the link by email and can AES-encrypt an entry so only they can read it until they reveal it. Built with Java, JSF and Bootstrap 5 on CouchDB, with sessions in Redis.",
     linkData: [
       ["https://toldyouso.oglimmer.com/", "web"],
       ["https://github.com/oglimmer/toldyouso", "source code"],
@@ -375,7 +383,7 @@ export const projects: Project[] = [
   },
   {
     title: "Grid Game One",
-    text: "A hex-based, no-luck, kinda-turn-based strategy game",
+    text: "A hex-based, no-luck, kinda-turn-based strategy game for two players on a 10x10 hex board. Each of the 5 turns has a draft, deploy and combat/move phase; infantry, tanks, airborne, helicopters and artillery get fortify, move, support or bombard commands that resolve simultaneously. Play against a human, an OpenAI-driven AI, by email or in a tutorial. Spring Boot backend, WebSocket sync to an HTML5 canvas client.",
     linkData: [
       ["https://ggo.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/ggo", "source code"],
@@ -384,7 +392,7 @@ export const projects: Project[] = [
   },
   {
     title: "Simple Card Game",
-    text: "A game for 4 players playable via email",
+    text: "A game of deduction and deception for 4 players, playable via email. Each player holds one card, draws a second every turn and must play one of the two; eight card types (Target, Spy, Fight, Protect, Replace, Change, High Val, Win) come from a 10-card stack. Moves are made with HTML-form buttons inside the email, a browser link, or a plain 'x-y-z' reply the server reads via IMAP or mbox. Java servlet app on Stripes.",
     linkData: [
       ["https://scg.oglimmer.com/", "play"],
       ["https://github.com/oglimmer/scg", "source code"],
@@ -393,7 +401,7 @@ export const projects: Project[] = [
   },
   {
     title: "SWLCG Deck Builder",
-    text: "An alternative approach to Star Wars LCG deck building",
+    text: "An alternative approach to Star Wars LCG deck building: instead of single cards you pick an affiliation and at least 10 objective card blocks from the Core Set and Desolation of Hoth. Live statistics show play cost, force icons, resources, damage capacity, card types and combat icons, and the finished deck downloads as an OCTGN .o8d file. Accounts and saved decks live in CouchDB; Groovy server, jQuery UI.",
     linkData: [
       ["https://swlcg.oglimmer.com/", "web"],
       ["https://github.com/oglimmer/deckbuilderswlcg", "source code"],
@@ -402,7 +410,7 @@ export const projects: Project[] = [
   },
   {
     title: "SWCCG Deck Builder",
-    text: "A web based approach to Star Wars CCG deck building",
+    text: "A web based approach to Star Wars CCG deck building. Pick the Light or Dark side, then add cards with a left-click and remove them with a middle- or shift-click until the deck holds exactly the 60 cards it needs to be valid. Cards are grouped by set and by type (character, starship, location, interrupt and more); a Groovy script converts tab-separated card lists to JSON. Accounts and decks are stored in CouchDB.",
     linkData: [
       ["https://github.com/oglimmer/deckbuilderswccg", "source code"],
     ],
@@ -410,7 +418,7 @@ export const projects: Project[] = [
   },
   {
     title: "Online card game environment",
-    text: "Let's you play SWCCG and SWLCG online card game",
+    text: "Lets you play the SWCCG and SWLCG card games online in the browser. Players share a virtual table where they move, flip, rotate and highlight cards, shuffle and search decks, draw to hand and adjust counters, with SWLCG extras like the Balance of the Force and the Death Star dial. Decks come from the deck builders through a shared login. Java server using Java-WebSocket, Dojo Toolkit client, CouchDB storage.",
     linkData: [
       ["https://bcg.oglimmer.com/", "web"],
       ["https://github.com/oglimmer/onlinecardgameassistance", "source code"],
@@ -419,7 +427,7 @@ export const projects: Project[] = [
   },
   {
     title: "Shadowrun Crossfire",
-    text: "A card game simulator / trainer. Source code is not publicly available due to the licensed nature of the original card game.",
+    text: "A simulator / trainer for the cooperative Shadowrun: Crossfire deck-building game. Runners pick a race (human, ork, troll, elf, dwarf) and a role (decker, face, street samurai, mage), buy cards from a market and fight obstacles in missions like Extraction and Dragon Fight. Console or Spring Boot web app over WebSocket. Source code is not publicly available due to the licensed nature of the original card game.",
     linkData: [
       ["https://www.youtube.com/watch?v=cnw0UfJFfiE", "demo video"],
     ],
@@ -430,7 +438,7 @@ export const projects: Project[] = [
 export const legacyProjects: Project[] = [
   {
     title: "podcast-human-syncer",
-    text: "Helps with 'who is talking' and 'who wants to talk next / now' for podcasts",
+    text: "Helps with 'who is talking' and 'who wants to talk next / now' for podcasts recorded without video. Participants join a named room and press 'I'm next', 'NOW!!!', 'I took over' or 'I want to finish'; everyone sees the current and queued speaker as profile pictures or animated GIFs, plus talk time per person and short chat lines. Svelte / Sapper frontend, Node.js server with Socket.IO and Redis holding the room state.",
     linkData: [
       ["https://github.com/oglimmer/podcast-human-syncer", "source code"],
     ],
@@ -438,7 +446,7 @@ export const legacyProjects: Project[] = [
   },
   {
     title: "UASparser",
-    text: "The Java side for user agent analysis. The legacy git repo's initial code was provided by me, see the first commit's author name ;) ",
+    text: "The Java side for user agent analysis: a library that matches user agent strings against the user-agent-string.info database and returns browser, operating system, device and robot details. It offers thread-safe, faster multithreaded and single-threaded (Hadoop-friendly) parsers and is published on Maven Central. The legacy git repo's initial code was provided by me, see the @author tag in the source ;)",
     linkData: [
       ["https://github.com/chetan/UASparser", "source code"],
     ],
@@ -446,7 +454,7 @@ export const legacyProjects: Project[] = [
   },
   {
     title: "Experimental binary store",
-    text: "A binary store server, called ifcdb - 'infrequently changed data database'",
+    text: "A binary store server, called ifcdb - 'infrequently changed data database'. It stores byte data under string ids through a plain HTTP API (GET, POST, DELETE), keeps the bytes on the file system and the index in MySQL via Hibernate or JDBC. A janitor thread archives and compresses the stored files; two instances run behind HAProxy for fail-over and load-balancing, with JMX MBeans exposing statistics.",
     linkData: [
       ["https://github.com/oglimmer/ifcdb", "source code"],
     ],
@@ -454,7 +462,7 @@ export const legacyProjects: Project[] = [
   },
   {
     title: "jFindPlus",
-    text: "A command-line utility to search for class files inside JAR, EAR, and WAR archives. Lists all classes, detects duplicate classes across multiple archives, and compares two JAR files for differences.",
+    text: "A command-line utility to search for class files inside JAR, EAR, and WAR archives. Lists all classes, detects duplicate classes across multiple archives, and compares two JAR files for differences in names, sizes and CRC content. Class and jar names can be filtered by substring or regex, inner classes are optional, and it installs via a Homebrew tap or builds into a single jar with Java 17.",
     linkData: [
       ["https://github.com/oglimmer/jfindplus", "source code"],
     ],
@@ -462,7 +470,7 @@ export const legacyProjects: Project[] = [
   },
   {
     title: "fulgens",
-    text: "A build, local deploy and run script generator",
+    text: "A build, local deploy and run script generator. A declarative Fulgensfile.js lists a project's components (Maven builds, Java, Node and shell processes, Tomcat, MySQL, CouchDB, Redis) and fulgens turns it into one bash script that builds, deploys and starts everything locally or in Docker, optionally inside a Vagrant box. It also documents and limits the Java and Docker versions used. Installed from npm.",
     linkData: [
       ["/blog/fulgens-build-deploy-script-generator", "blog post"],
       ["https://github.com/oglimmer/fulgens", "source code"],
@@ -472,7 +480,7 @@ export const legacyProjects: Project[] = [
   },
   {
     title: "oglimmer-commons",
-    text: "Prevent boilerplate code for random strings and names, SPI-based slf4j configuration, sophisticated property files, human readable representation of date differences and getting attributes from MANIFEST.FM files.",
+    text: "Prevent boilerplate code for random strings and names, SPI-based slf4j configuration, sophisticated property files, human readable representation of date differences and getting attributes from MANIFEST.FM files. Property files are JSON, reload on change and merge classpath with external files; the logback setup looks at a system property, then /etc, then the classpath. Available on Maven Central.",
     linkData: [
       ["https://github.com/oglimmer/utils", "source code"],
       ["https://search.maven.org/artifact/de.oglimmer.utils/common-utils", "maven central"],
