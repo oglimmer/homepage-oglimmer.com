@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Time Tells - Shareable Timelines of How Things Evolved",
+    text: "Build timelines of how something changed over time: history, products, ideas. Each event has a date, a short Markdown summary, an optional image and an optional full story of text and image blocks. Images come from upload, paste or a URL and are kept in Postgres. Each timeline gets a public, vertically scrolling page. A built-in MCP server with its own OAuth lets Claude create and edit timelines for you.",
+    linkData: [
+      ["https://history.oglimmer.com/", "Web"],
+      ["https://github.com/oglimmer/time-tells", "source code"]
+    ],
+    techList: "[Go, chi, pgx, PostgreSQL, OIDC, MCP, OAuth 2.1, Vue 3, Vite, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "Sprawl Syndicate - Turn-Based Multiplayer Turf War",
     text: "An online turf war for six bosses on an 8x8 city. Hire crews, take blocks, raid and fight rivals, and keep the police off your back as chaos rises. All humans plan at the same time, then the turn resolves in a fixed order. Empty seats go to computer bosses at four skill levels. Rules follow a 1996 turn-based classic via a clean-room spec, checked by a parity test that replays recorded games roll by roll.",
     linkData: [
