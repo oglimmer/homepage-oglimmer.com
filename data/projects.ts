@@ -8,6 +8,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Sound Recorder - Record Any App or Output Device on macOS",
+    text: "A small native macOS app that records exactly what one app or one output device plays, straight to a WAV file. Pick a source like Safari or your USB DAC, click Record, click Stop. No virtual audio driver or loopback device needed: it uses Core Audio process taps through the catap CLI and stops it cleanly with SIGINT so the file is always written. A built-in self-check guards the parsing of catap's device and app lists.",
+    linkData: [
+      ["https://github.com/oglimmer/sound-recorder", "source code"]
+    ],
+    techList: "[Swift, SwiftUI, Core Audio, Python, catap, macOS]"
+  },
+  {
     title: "Time Tells - Shareable Timelines of How Things Evolved",
     text: "Build timelines of how something changed over time: history, products, ideas. Each event has a date, a short Markdown summary, an optional image and an optional full story of text and image blocks. Images come from upload, paste or a URL and are kept in Postgres. Each timeline gets a public, vertically scrolling page. A built-in MCP server with its own OAuth lets Claude create and edit timelines for you.",
     linkData: [
