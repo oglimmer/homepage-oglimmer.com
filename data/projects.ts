@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Talk to Diagram - Explain Out Loud, Get a Diagram",
+    text: "Explain something out loud and watch it turn into a diagram. The browser records your microphone, Whisper transcribes it every five seconds, and on a button press Claude turns the transcript into nodes and edges, or updates the diagram that is already there. Drag, connect, rename and re-layout nodes, then hide the side panel to present. No database: export and import JSON, or save a PNG. A shared access code guards the API.",
+    linkData: [
+      ["https://talk-to-diagram.oglimmer.com/", "Web"],
+      ["https://github.com/oglimmer/talk-to-diagram", "source code"]
+    ],
+    techList: "[Go, Claude API, Whisper, AI, Vue 3, Vue Flow, elkjs, TypeScript, Vite, Docker, Kubernetes, Helm, ArgoCD]"
+  },
+  {
     title: "Sound Recorder - Record Any App or Output Device on macOS",
     text: "A small native macOS app that records exactly what one app or one output device plays, straight to a WAV file. Pick a source like Safari or your USB DAC, click Record, click Stop. No virtual audio driver or loopback device needed: it uses Core Audio process taps through the catap CLI and stops it cleanly with SIGINT so the file is always written. A built-in self-check guards the parsing of catap's device and app lists.",
     linkData: [
