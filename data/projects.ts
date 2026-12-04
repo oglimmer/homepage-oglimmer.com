@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Galaxy Taxi - A 3D Space Taxi Game in the Browser",
+    text: "Fly a little space taxi through a 3D scene and carry passengers between numbered landing pads. Boost up with Space, steer with the arrow keys or WASD while you fly, and touch down slowly or you crash. Each guest's color tells you which pad they want. Fuel runs low, so land on pad 1, the gas station, and pay to fill up. Drag the mouse to look around and use the wheel to zoom. It is one HTML file with Three.js and no build step.",
+    linkData: [
+      ["https://oglimmer.github.io/galaxy-taxi/", "play"],
+      ["https://github.com/oglimmer/galaxy-taxi", "source code"]
+    ],
+    techList: "[Three.js, WebGL, JavaScript, HTML, GitHub Pages]"
+  },
+  {
     title: "Talk to Diagram - Explain Out Loud, Get a Diagram",
     text: "Explain something out loud and watch it turn into a diagram. The browser records your microphone, Whisper transcribes it every five seconds, and on a button press Claude turns the transcript into nodes and edges, or updates the diagram that is already there. Drag, connect, rename and re-layout nodes, then hide the side panel to present. No database: export and import JSON, or save a PNG. A shared access code guards the API.",
     linkData: [
