@@ -29,6 +29,7 @@ export const projects: Project[] = [
     title: "Sound Recorder - Record Any App or Output Device on macOS",
     text: "A small native macOS app that records exactly what one app or one output device plays, straight to a WAV file. Pick a source like Safari or your USB DAC, click Record, click Stop. No virtual audio driver or loopback device needed: it uses Core Audio process taps through the catap CLI and stops it cleanly with SIGINT so the file is always written. A built-in self-check guards the parsing of catap's device and app lists.",
     linkData: [
+      ["https://oglimmer.github.io/sound-recorder/", "Web"],
       ["https://github.com/oglimmer/sound-recorder", "source code"]
     ],
     techList: "[Swift, SwiftUI, Core Audio, Python, catap, macOS]"
