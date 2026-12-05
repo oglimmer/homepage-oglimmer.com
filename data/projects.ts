@@ -27,12 +27,12 @@ export const projects: Project[] = [
   },
   {
     title: "Sound Recorder - Record Any App or Output Device on macOS",
-    text: "A small native macOS app that records exactly what one app or one output device plays, straight to a WAV file. Pick a source like Safari or your USB DAC, click Record, click Stop. No virtual audio driver or loopback device needed: it uses Core Audio process taps through the catap CLI and stops it cleanly with SIGINT so the file is always written. A built-in self-check guards the parsing of catap's device and app lists.",
+    text: "A native macOS app that records what one app or output device plays, for example a Zoom call, plus your mic, straight to WAV. No virtual audio driver: it uses Core Audio process taps via catap. Then Voice-2-Text with local AI: Qwen3-ASR writes the transcript on your Mac and a local speaker model tells who said what. Optional: Claude fixes names, writes meeting notes and files each meeting in a searchable archive.",
     linkData: [
       ["https://oglimmer.github.io/sound-recorder/", "Web"],
       ["https://github.com/oglimmer/sound-recorder", "source code"]
     ],
-    techList: "[Swift, SwiftUI, Core Audio, Python, catap, macOS]"
+    techList: "[Swift, SwiftUI, Core Audio, Python, catap, Local AI, Qwen3-ASR, Voice-2-Text, Claude Code, macOS]"
   },
   {
     title: "Time Tells - Shareable Timelines of How Things Evolved",
