@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Grille-O-Matic - A 3D Fast-Food Kitchen Game",
+    text: "Command a robot in a fast-food kitchen in your browser. Up to five guests order at once. Click a station to send the robot there: it fetches the ingredients, cooks them, builds each meal on a tray and serves it. Commands wait in a queue, so plan ahead. The game logic is plain TypeScript with unit tests, apart from the Three.js scene. All art, 3D models and music were made with AI tools: Seedream for images, Tripo for models.",
+    linkData: [
+      ["https://grille.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/grille-o-matic", "source code"]
+    ],
+    techList: "[Three.js, WebGL, TypeScript, Vite, AI, Seedream, Tripo, Blender, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "Galaxy Taxi - A 3D Space Taxi Game in the Browser",
     text: "Fly a little space taxi through a 3D scene and carry passengers between numbered landing pads. Boost up with Space, steer with the arrow keys or WASD while you fly, and touch down slowly or you crash. Each guest's color tells you which pad they want. Fuel runs low, so land on pad 1, the gas station, and pay to fill up. Drag the mouse to look around and use the wheel to zoom. It is one HTML file with Three.js and no build step.",
     linkData: [
