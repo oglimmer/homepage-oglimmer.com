@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Citybuilder",
+    text: "A card-based multiplayer board game in 3D. Each month players bid in auctions for building cards such as shops, restaurants or criminal businesses, place them on a shared city and collect rent that depends on the neighbouring lots. The richest player wins. Version 2 is a Go server that pushes each change over Server-Sent Events, and a Three.js client on a floating island with traffic, music and AI-made 3D models.",
+    linkData: [
+      ["https://cb.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/citybuilder", "source code"],
+    ],
+    techList: "[Go, Server-Sent Events, Three.js, WebGL, JavaScript, Vite, AI, Seedream, Tripo, Docker, Kubernetes, Helm]"
+  },
+  {
     title: "Grille-O-Matic - A 3D Fast-Food Kitchen Game",
     text: "Command a robot in a fast-food kitchen in your browser. Up to five guests order at once. Click a station to send the robot there: it fetches the ingredients, cooks them, builds each meal on a tray and serves it. Commands wait in a queue, so plan ahead. The game logic is plain TypeScript with unit tests, apart from the Three.js scene. All art, 3D models and music were made with AI tools: Seedream for images, Tripo for models.",
     linkData: [
@@ -407,15 +416,6 @@ export const projects: Project[] = [
       ["https://github.com/oglimmer/yatdg", "source code"],
     ],
     techList: "[Java, HTML5 Canvas, JavaScript, Maven, Docker, Kubernetes]"
-  },
-  {
-    title: "Citybuilder",
-    text: "A card-based multiplayer online board game with real-time competitive gameplay. Each month players bid in auctions for building cards such as shops, restaurants or criminal businesses, place them on a shared city map and collect rent that depends on neighbouring fields. The richest player wins. Node.js server with Socket.IO and CouchDB, HTML5 Canvas client built with Vite, in English and German.",
-    linkData: [
-      ["https://cb.oglimmer.com/", "play"],
-      ["https://github.com/oglimmer/citybuilder", "source code"],
-    ],
-    techList: "[Node.js, Vite, HTML5 Canvas, Socket.IO, JavaScript, CouchDB, Docker, Kubernetes]"
   },
   {
     title: "Told you so!",
