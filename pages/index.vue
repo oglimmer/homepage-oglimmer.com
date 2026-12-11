@@ -167,6 +167,21 @@
             >{{ label }} <span aria-hidden="true">↗</span></a>
           </div>
         </article>
+
+        <!-- Fills the free grid slot next to the 5 project cards -->
+        <NuxtLink
+          v-reveal="{ delay: rest.length * 70 }"
+          to="/projects"
+          class="group flex flex-col items-start justify-center surface-interactive p-6"
+        >
+          <span class="meta-label">{{ allProjects.length }} projects</span>
+          <h3 class="mt-3 font-display text-xl font-semibold text-bone transition-colors group-hover:text-marigold-300">
+            See all projects <span aria-hidden="true" class="inline-block transition-transform group-hover:translate-x-0.5">→</span>
+          </h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-bone/65">
+            Apps, games, tools and experiments. Old and new.
+          </p>
+        </NuxtLink>
       </div>
     </section>
 
