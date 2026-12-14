@@ -18,7 +18,7 @@
           // This page intentionally left punny
         </p>
         <div class="mt-9 flex flex-wrap items-center gap-4 animate-rise-in" style="animation-delay: 220ms;">
-          <a href="#work" class="btn-primary">See the work <span aria-hidden="true">↓</span></a>
+          <a href="#games" class="btn-primary">See the work <span aria-hidden="true">↓</span></a>
           <NuxtLink to="/blog" class="btn-ghost">Read the blog <span aria-hidden="true">→</span></NuxtLink>
         </div>
       </div>
@@ -90,63 +90,87 @@
       </div>
     </section>
 
-    <!-- ============ WORK ============ -->
-    <section id="work" class="scroll-mt-24 border-t border-bone/10 py-20">
+    <!-- ============ WORK: games, then projects ============ -->
+    <section
+      v-for="group in workGroups"
+      :id="group.id"
+      :key="group.id"
+      class="scroll-mt-24 border-t border-bone/10 py-20"
+    >
       <div class="flex items-end justify-between gap-6">
         <h2 class="font-display text-3xl font-semibold tracking-tight text-bone md:text-4xl">
-          Things I've built
+          {{ group.title }}
         </h2>
-        <NuxtLink to="/projects" class="link-underline shrink-0 text-sm font-medium">
-          All projects <span aria-hidden="true">→</span>
+        <NuxtLink :to="`/${group.id}`" class="link-underline shrink-0 text-sm font-medium">
+          All {{ group.id }} <span aria-hidden="true">→</span>
         </NuxtLink>
       </div>
 
       <!-- Live status of my services, from Status Tacos -->
       <TacosStatus
-        v-if="liveStatus"
+        v-if="group.id === 'projects' && liveStatus"
         class="mt-10"
         :api-url="liveStatus.apiUrl"
         :page-url="liveStatus.pageUrl"
       />
 
-      <!-- Featured project -->
+      <!-- Featured item -->
       <NuxtLink
-        v-if="featured"
-        :to="featured.linkData[0]?.[0] ?? '/projects'"
+        v-if="group.featured"
+        :to="group.featured.linkData[0]?.[0] ?? '/projects'"
         target="_blank"
         rel="noopener noreferrer"
-        class="group mt-10 block surface-interactive p-7 md:p-9"
+        class="group mt-10 grid items-center gap-8 surface-interactive p-7 md:p-9 lg:grid-cols-2"
       >
+        <div>
         <div class="flex items-center gap-3">
           <span class="meta-label">Latest build</span>
           <span class="h-px flex-1 bg-bone/10" />
         </div>
         <h3 class="mt-4 font-display text-2xl font-semibold text-bone transition-colors group-hover:text-marigold-300 md:text-3xl">
-          {{ featured.title }}
+          {{ group.featured.title }}
         </h3>
         <p class="mt-3 max-w-2xl leading-relaxed text-bone/70">
-          {{ featured.text }}
+          {{ group.featured.text }}
         </p>
-        <div v-if="featured.techList" class="mt-5 flex flex-wrap gap-2">
-          <span v-for="tech in parseTechList(featured.techList)" :key="tech" class="tag">{{ tech }}</span>
+        <div v-if="group.featured.techList" class="mt-5 flex flex-wrap gap-2">
+          <span v-for="tech in parseTechList(group.featured.techList)" :key="tech" class="tag">{{ tech }}</span>
         </div>
         <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2">
           <span
-            v-for="[url, label] in featured.linkData"
+            v-for="[url, label] in group.featured.linkData"
             :key="url"
             class="font-mono text-xs text-marigold-400"
           >{{ label }} <span aria-hidden="true">↗</span></span>
         </div>
+        </div>
+        <img
+          v-if="group.featured.image"
+          :src="group.featured.image"
+          :alt="`Screenshot of ${group.featured.title}`"
+          width="1280"
+          height="800"
+          class="aspect-[16/10] w-full rounded-xl border border-bone/10 object-cover"
+        >
       </NuxtLink>
 
       <!-- Rest of the grid -->
       <div class="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <article
-          v-for="(project, i) in rest"
+          v-for="(project, i) in group.items"
           :key="project.title"
           v-reveal="{ delay: i * 70 }"
           class="group flex flex-col surface-interactive p-6"
         >
+          <img
+            v-if="project.image"
+            :src="project.image"
+            :alt="`Screenshot of ${project.title}`"
+            width="1280"
+            height="800"
+            loading="lazy"
+            class="mb-5 aspect-[16/10] w-full rounded-xl border border-bone/10 object-cover"
+          >
           <h3 class="font-display text-xl font-semibold text-bone transition-colors group-hover:text-marigold-300">
             {{ project.title }}
           </h3>
@@ -168,18 +192,18 @@
           </div>
         </article>
 
-        <!-- Fills the free grid slot next to the 5 project cards -->
+        <!-- Fills the free grid slot next to the 5 cards -->
         <NuxtLink
-          v-reveal="{ delay: rest.length * 70 }"
-          to="/projects"
+          v-reveal="{ delay: group.items.length * 70 }"
+          :to="`/${group.id}`"
           class="group flex flex-col items-start justify-center surface-interactive p-6"
         >
-          <span class="meta-label">{{ allProjects.length }} projects</span>
+          <span class="meta-label">{{ group.total }} {{ group.id }}</span>
           <h3 class="mt-3 font-display text-xl font-semibold text-bone transition-colors group-hover:text-marigold-300">
-            See all projects <span aria-hidden="true" class="inline-block transition-transform group-hover:translate-x-0.5">→</span>
+            See all {{ group.id }} <span aria-hidden="true" class="inline-block transition-transform group-hover:translate-x-0.5">→</span>
           </h3>
           <p class="mt-2.5 text-sm leading-relaxed text-bone/65">
-            Apps, games, tools and experiments. Old and new.
+            {{ group.blurb }}
           </p>
         </NuxtLink>
       </div>
@@ -273,7 +297,7 @@
 
 <script setup lang="ts">
 import { type BlogPost, getDeduplicatedPosts, getTranslation, formatBlogDate } from '~/data/blog-posts'
-import { projects as allProjects, parseTechList } from '~/data/projects'
+import { games, projects, parseTechList } from '~/data/projects'
 import { k8sPortalItems as allK8sPortalItems } from '~/data/k8s-portal'
 import { runTypewriter, typedSlice } from '~/utils/typewriter'
 
@@ -303,9 +327,11 @@ onBeforeUnmount(() => {
   stopTypewriter = null
 })
 
-const featured = computed(() => allProjects[0])
-const rest = computed(() => allProjects.slice(1, 6))
-const liveStatus = allProjects.find(p => p.liveStatus)?.liveStatus
+const workGroups = [
+  { id: 'games', title: 'Games I\'ve built', featured: games[0], items: games.slice(1, 6), total: games.length, blurb: 'Browser, board and card games. Old and new.' },
+  { id: 'projects', title: 'Things I\'ve built', featured: undefined, items: projects.slice(0, 5), total: projects.length, blurb: 'Apps, tools and experiments. Old and new.' },
+]
+const liveStatus = projects.find(p => p.liveStatus)?.liveStatus
 
 const k8sPortalItemsPreview = computed(() => allK8sPortalItems.slice(0, 3))
 

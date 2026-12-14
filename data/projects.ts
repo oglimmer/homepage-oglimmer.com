@@ -3,12 +3,15 @@ export interface Project {
   text: string
   linkData: [string, string][]
   techList?: string
+  // screenshot under public/, e.g. /images/games/foo.jpg (1280x800)
+  image?: string
   liveStatus?: { apiUrl: string, pageUrl: string }
 }
 
-export const projects: Project[] = [
+export const games: Project[] = [
   {
     title: "End of the World - An Isometric Twin-Stick Shooter",
+    image: "/images/games/end-of-the-world.jpg",
     text: "Survive five waves of the undead in a ruined town, then take down the Rot King. Zombies split into minis, Skitters zigzag, Spitters fly and Brutes charge. Dash through danger, switch between five weapons, chain kills for up to 5x points and pick a perk between waves. Play with a controller, keyboard and mouse, or touch. Three.js and no build step. The monsters were made with AI: Seedream for concept art, Tripo for models and rigs, Blender for the weapons.",
     linkData: [
       ["https://oglimmer.github.io/end-of-the-world/", "play"],
@@ -18,6 +21,7 @@ export const projects: Project[] = [
   },
   {
     title: "Citybuilder",
+    image: "/images/games/citybuilder.jpg",
     text: "A card-based multiplayer board game in 3D. Each month players bid in auctions for building cards such as shops, restaurants or criminal businesses, place them on a shared city and collect rent that depends on the neighbouring lots. The richest player wins. Version 2 is a Go server that pushes each change over Server-Sent Events, and a Three.js client on a floating island with traffic, music and AI-made 3D models.",
     linkData: [
       ["https://cb.oglimmer.com/", "play"],
@@ -27,6 +31,7 @@ export const projects: Project[] = [
   },
   {
     title: "Grille-O-Matic - A 3D Fast-Food Kitchen Game",
+    image: "/images/games/grille-o-matic.jpg",
     text: "Command a robot in a fast-food kitchen in your browser. Up to five guests order at once. Click a station to send the robot there: it fetches the ingredients, cooks them, builds each meal on a tray and serves it. Commands wait in a queue, so plan ahead. The game logic is plain TypeScript with unit tests, apart from the Three.js scene. All art, 3D models and music were made with AI tools: Seedream for images, Tripo for models.",
     linkData: [
       ["https://grille.oglimmer.com/", "play"],
@@ -36,6 +41,7 @@ export const projects: Project[] = [
   },
   {
     title: "Galaxy Taxi - A 3D Space Taxi Game in the Browser",
+    image: "/images/games/galaxy-taxi.jpg",
     text: "Fly a little space taxi through a 3D scene and carry passengers between numbered landing pads. Boost up with Space, steer with the arrow keys or WASD while you fly, and touch down slowly or you crash. Each guest's color tells you which pad they want. Fuel runs low, so land on pad 1, the gas station, and pay to fill up. Drag the mouse to look around and use the wheel to zoom. It is one HTML file with Three.js and no build step.",
     linkData: [
       ["https://space.oglimmer.com/", "play"],
@@ -43,6 +49,123 @@ export const projects: Project[] = [
     ],
     techList: "[Three.js, WebGL, JavaScript, HTML, GitHub Pages]"
   },
+  {
+    title: "Sprawl Syndicate - Turn-Based Multiplayer Turf War",
+    image: "/images/games/sprawl-syndicate.jpg",
+    text: "An online turf war for six bosses on an 8x8 city. Hire crews, take blocks, raid and fight rivals, and keep the police off your back as chaos rises. All humans plan at the same time, then the turn resolves in a fixed order. Empty seats go to computer bosses at four skill levels. Rules follow a 1996 turn-based classic via a clean-room spec, checked by a parity test that replays recorded games roll by roll.",
+    linkData: [
+      ["https://sprawl.oglimmer.com/", "Web"]
+    ],
+    techList: "[Go, chi, PostgreSQL, Server-Sent Events, Vue 3, Pinia, TypeScript, Vite, Docker, Kubernetes, Helm]"
+  },
+  {
+    title: "Shadowrun TCG - Digital Card Game in Godot",
+    image: "/images/games/shadowrun-tcg.jpg",
+    text: "A digital build of the 1997 Shadowrun trading card game, playable solo against an AI, hotseat, or online with up to four players. The headless rules engine records every change as an Action with seeded randomness, so games save, replay, undo and run over the network from one code base. All 500+ printed cards are in, and a full-screen theatre narrates each run. An unofficial, non-commercial fan work.",
+    linkData: [
+      ["https://srtcg.oglimmer.com/", "Web"]
+    ],
+    techList: "[Godot 4, GDScript, gdUnit4, WebSocket, Python, Nuxt, Vue, Docker, Kubernetes, Helm]"
+  },
+  {
+    title: "CP2077 TCG - Online Tabletop for a Cyberpunk Card Game",
+    image: "/images/games/cp2077-tcg.jpg",
+    text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag, flip and rotate cards, move them between hand, board and trash, and roll dice. A deck builder saves decks, hands stay hidden, and each player sees the board from their own side. Works with mouse or iPad touch. An unofficial fan work, not endorsed by CD PROJEKT RED.",
+    linkData: [
+      ["https://cp-tcg.oglimmer.com/", "Web"]
+    ],
+    techList: "[Vue 3, Vite, JavaScript, Node.js, Express, Socket.io, WebSocket, Docker, Kubernetes, Helm]"
+  },
+  {
+    title: "Boardwalk Billionaire - Property Trading Board Game",
+    image: "/images/games/boardwalk-billionaire.jpg",
+    text: "A multiplayer property trading board game for up to four players: humans meet in a lobby and AI opponents fill the empty seats. Buy properties on the 40-space board, collect rent, build houses and hotels, take mortgages, trade with other players and draw from 13 kinds of fortune cards until one player is left standing. A Spring Boot backend keeps all players in sync over WebSocket (STOMP).",
+    linkData: [
+      ["https://boardwalk-billionaire.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/boardwalk-billionaire", "source code"]
+    ],
+    techList: "[Vue 3, TypeScript, Pinia, Vite, Java, Docker, Kubernetes]"
+  },
+  {
+    title: "Cybernight - Multiplayer Card Game",
+    image: "/images/games/cybernight.jpg",
+    text: "A cyberpunk deck-building card game for several players. As a fixer you buy cards from a shared market, recruit runners with combat, stealth, cyber and overcome skills, equip them and send them on multi-step jobs for cash and fame, while rising alert taxes your earnings. Turns build up over time and run out after 250; in Idle Mode players drop in and out, while Table Mode passes spent turns to rivals.",
+    linkData: [
+      ["https://cybernight.oglimmer.com", "Web"]
+    ],
+    techList: "[Vue, TypeScript, Java, Spring, JPA]"
+  },
+  {
+    title: "Code Your Restaurant",
+    image: "/images/games/code-your-restaurant.jpg",
+    text: "An online multiplayer coding game: write the management logic of a restaurant chain in JavaScript and compete against all other players in a simulated year every 15 minutes. Your code leases property, hires waiters and chefs, buys ingredients and sets menu prices, while guests pick restaurants weighted by appeal. You write modern JavaScript in a Monaco editor (the editor from VS Code), and it runs on GraalJS inside a sandboxed Java engine. The web app is Spring Boot, rules are Groovy scripts, data lives in CouchDB.",
+    linkData: [
+      ["https://www.codeyourrestaurant.com/", "play"],
+      ["https://github.com/oglimmer/cyc", "source code"],
+    ],
+    techList: "[Java 21, Spring Boot, GraalJS, JavaScript, Monaco, Groovy, CouchDB, Maven, Docker, Helm, Kubernetes]"
+  },
+  {
+    title: "Junta Online",
+    image: "/images/games/junta-online.jpg",
+    text: "A classic board game played asynchronously via email: players take roles in the government of a banana republic and compete through elections, budgets, assassinations and putsches. Each turn emails the next player, who can also message others. Built with Spring Boot, JSP and a state machine of over 30 game phases. Source code is not publicly available due to the licensed nature of the original board game.",
+    linkData: [
+      ["https://junta-online.net/", "play"],
+    ],
+    techList: "[HTML4, JavaScript, Java, Spring, JDBC, Lombok, Flyway]"
+  },
+  {
+    title: "Yet Another Tower Defense Game",
+    image: "/images/games/tower-defense.jpg",
+    text: "A two-player fantasy combat game on a 19x9 hex grid. Each side deploys swordsmen, an archer, a wizard and a ram, which march along three roads toward a central castle, fighting ranged and melee battles; whoever holds the castle alone after ten rounds wins. Play a friend or a computer opponent, with live updates over WebSockets. A built-in MCP server with OAuth lets AI clients like Claude create, join and play games. One small Go binary with the web client embedded; the pixel art was made with AI image generation.",
+    linkData: [
+      ["https://td.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/yatdg", "source code"],
+    ],
+    techList: "[Go, WebSocket, JavaScript, MCP, OAuth 2.0, Docker, Helm, Kubernetes]"
+  },
+  {
+    title: "Grid Game One",
+    image: "/images/games/grid-game-one.jpg",
+    text: "A hex-based, no-luck, kinda-turn-based strategy game for two players on a 10x10 hex board. Each of the 5 turns has a draft, deploy and combat/move phase; infantry, tanks, airborne, helicopters and artillery get fortify, move, support or bombard commands that resolve simultaneously. Earn points by holding enemy cities and winning battles. Play the built-in AI, host or join a public multiplayer game with an invite link, or learn in the tutorial and field manual. Spring Boot backend with WebSocket sync to an SVG board; the artwork was made with AI image generation.",
+    linkData: [
+      ["https://ggo.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/ggo", "source code"],
+    ],
+    techList: "[Java 21, Spring Boot, WebSocket, Thymeleaf, JavaScript, SVG, MariaDB, Maven, Docker]"
+  },
+  {
+    title: "Simple Card Game",
+    image: "/images/games/simple-card-game.jpg",
+    text: "A game of deduction and deception for 2 to 4 players, played on Discord. Each player holds one card, draws a second every turn and must play one of the two; eight card types (Target, Spy, Fight, Protect, Replace, Change, High Val, Win) come from a 10-card stack. Type /scg in a channel and pick the other players; on your turn the bot sends you a DM with one button per card, and dropdowns ask for a target when a card needs one. The bot draws the cards as images. Spring Boot with JDA, plus a rules page in English and German.",
+    linkData: [
+      ["https://scg.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/scg", "source code"],
+    ],
+    techList: "[Java 25, Spring Boot, JDA, Discord, Thymeleaf, Maven, Docker, Helm, Kubernetes]"
+  },
+  {
+    title: "Online card game environment",
+    image: "/images/games/online-card-game.jpg",
+    text: "Lets you play the SWCCG and SWLCG card games online in the browser. Players share a virtual table where they move, flip, rotate and highlight cards, shuffle and search decks, draw to hand and adjust counters, with SWLCG extras like the Balance of the Force and the Death Star dial. Decks come from the deck builders through a shared login. Java server using Java-WebSocket, Dojo Toolkit client, CouchDB storage.",
+    linkData: [
+      ["https://bcg.oglimmer.com/", "web"],
+      ["https://github.com/oglimmer/onlinecardgameassistance", "source code"],
+    ],
+    techList: "[HTML5 (Websockets via Java-WebSocket), Dojo Toolkit, CouchDB, Java/Groovy]"
+  },
+  {
+    title: "Shadowrun Crossfire",
+    image: "/images/games/shadowrun-crossfire.jpg",
+    text: "A simulator / trainer for the cooperative Shadowrun: Crossfire deck-building game. Runners pick a race (human, ork, troll, elf, dwarf) and a role (decker, face, street samurai, mage), buy cards from a market and fight obstacles in missions like Extraction and Dragon Fight. Console or Spring Boot web app over WebSocket. Source code is not publicly available due to the licensed nature of the original card game.",
+    linkData: [
+      ["https://www.youtube.com/watch?v=cnw0UfJFfiE", "demo video"],
+    ],
+    techList: "[Java8, maven, Lombok]"
+  },
+]
+
+export const projects: Project[] = [
   {
     title: "Talk to Diagram - Explain Out Loud, Get a Diagram",
     text: "Explain something out loud and watch it turn into a diagram. The browser records your microphone, Whisper transcribes it every five seconds, and on a button press Claude turns the transcript into nodes and edges, or updates the diagram that is already there. Drag, connect, rename and re-layout nodes, then hide the side panel to present. No database: export and import JSON, or save a PNG. A shared access code guards the API.",
@@ -69,30 +192,6 @@ export const projects: Project[] = [
       ["https://github.com/oglimmer/time-tells", "source code"]
     ],
     techList: "[Go, chi, pgx, PostgreSQL, OIDC, MCP, OAuth 2.1, Vue 3, Vite, Docker, Kubernetes, Helm]"
-  },
-  {
-    title: "Sprawl Syndicate - Turn-Based Multiplayer Turf War",
-    text: "An online turf war for six bosses on an 8x8 city. Hire crews, take blocks, raid and fight rivals, and keep the police off your back as chaos rises. All humans plan at the same time, then the turn resolves in a fixed order. Empty seats go to computer bosses at four skill levels. Rules follow a 1996 turn-based classic via a clean-room spec, checked by a parity test that replays recorded games roll by roll.",
-    linkData: [
-      ["https://sprawl.oglimmer.com/", "Web"]
-    ],
-    techList: "[Go, chi, PostgreSQL, Server-Sent Events, Vue 3, Pinia, TypeScript, Vite, Docker, Kubernetes, Helm]"
-  },
-  {
-    title: "Shadowrun TCG - Digital Card Game in Godot",
-    text: "A digital build of the 1997 Shadowrun trading card game, playable solo against an AI, hotseat, or online with up to four players. The headless rules engine records every change as an Action with seeded randomness, so games save, replay, undo and run over the network from one code base. All 500+ printed cards are in, and a full-screen theatre narrates each run. An unofficial, non-commercial fan work.",
-    linkData: [
-      ["https://srtcg.oglimmer.com/", "Web"]
-    ],
-    techList: "[Godot 4, GDScript, gdUnit4, WebSocket, Python, Nuxt, Vue, Docker, Kubernetes, Helm]"
-  },
-  {
-    title: "CP2077 TCG - Online Tabletop for a Cyberpunk Card Game",
-    text: "An online table for playing the Cyberpunk 2077 trading card game with a friend. Two players share one board in real time: drag, flip and rotate cards, move them between hand, board and trash, and roll dice. A deck builder saves decks, hands stay hidden, and each player sees the board from their own side. Works with mouse or iPad touch. An unofficial fan work, not endorsed by CD PROJEKT RED.",
-    linkData: [
-      ["https://cp-tcg.oglimmer.com/", "Web"]
-    ],
-    techList: "[Vue 3, Vite, JavaScript, Node.js, Express, Socket.io, WebSocket, Docker, Kubernetes, Helm]"
   },
   {
     title: "Wisp - Folder-Based Markdown Note Editor",
@@ -200,15 +299,6 @@ export const projects: Project[] = [
     techList: "[Go, Zed, ccrypt, Homebrew]"
   },
   {
-    title: "Boardwalk Billionaire - Property Trading Board Game",
-    text: "A multiplayer property trading board game for up to four players: humans meet in a lobby and AI opponents fill the empty seats. Buy properties on the 40-space board, collect rent, build houses and hotels, take mortgages, trade with other players and draw from 13 kinds of fortune cards until one player is left standing. A Spring Boot backend keeps all players in sync over WebSocket (STOMP).",
-    linkData: [
-      ["https://boardwalk-billionaire.oglimmer.com/", "play"],
-      ["https://github.com/oglimmer/boardwalk-billionaire", "source code"]
-    ],
-    techList: "[Vue 3, TypeScript, Pinia, Vite, Java, Docker, Kubernetes]"
-  },
-  {
     title: "git-llm - AI Commit Message Helper",
     text: "A Git extension that writes commit messages with AI, using Simon Willison's llm CLI or Claude Code in headless mode. Stage your changes and run 'git llm': it sends the staged diff, the file list and the last five commit messages so the result matches the repo's style, then lets you commit, edit or abort. Flags pick the backend and model or skip the prompt, and it warns when a diff runs past 5,000 lines.",
     linkData: [
@@ -224,14 +314,6 @@ export const projects: Project[] = [
       ["https://github.com/oglimmer/coffee-kcal-calc/", "source code"]
     ],
     techList: "[Vue 3, TypeScript, Vite]"
-  },
-  {
-    title: "Cybernight - Multiplayer Card Game",
-    text: "A cyberpunk deck-building card game for several players. As a fixer you buy cards from a shared market, recruit runners with combat, stealth, cyber and overcome skills, equip them and send them on multi-step jobs for cash and fame, while rising alert taxes your earnings. Turns build up over time and run out after 250; in Idle Mode players drop in and out, while Table Mode passes spent turns to rivals.",
-    linkData: [
-      ["https://cybernight.oglimmer.com", "Web"]
-    ],
-    techList: "[Vue, TypeScript, Java, Spring, JPA]"
   },
   {
     title: "Picz2 - Image Sharing System",
@@ -392,15 +474,6 @@ export const projects: Project[] = [
     techList: "[Java, github-action, FSM, AST]"
   },
   {
-    title: "Code Your Restaurant",
-    text: "An online multiplayer coding game: write the management logic of a restaurant chain in JavaScript and compete against all other players in a simulated year every 15 minutes. Your code leases property, hires waiters and chefs, buys ingredients and sets menu prices, while guests pick restaurants weighted by appeal. Player code runs in Rhino inside a sandboxed Java engine; rules are Groovy scripts, data in CouchDB.",
-    linkData: [
-      ["https://www.codeyourrestaurant.com/", "play"],
-      ["https://github.com/oglimmer/cyc", "source code"],
-    ],
-    techList: "[Java8, maven, CouchDB, JavaScript, Rhino, Groovy, Ace]"
-  },
-  {
     title: "Lunchy",
     text: "A corporate lunch information system that keeps track of lunch locations near offices. Each community gets its own subdomain with offices, tagged locations, pictures and reviews that record rating, travel and on-site time. A finder suggests where to eat today by tags, lunch partners, maximum turnaround time and minimum rating, or picks a random spot. Java with Jersey, jOOQ, Liquibase and MySQL; AngularJS frontend.",
     linkData: [
@@ -410,23 +483,6 @@ export const projects: Project[] = [
     techList: "[Java8, maven, Jooq, Liquibase, AngularJS, Boostrap, Jersey, Lombok, Webjars]"
   },
   {
-    title: "Junta Online",
-    text: "A classic board game played asynchronously via email: players take roles in the government of a banana republic and compete through elections, budgets, assassinations and putsches. Each turn emails the next player, who can also message others. Built with Spring Boot, JSP and a state machine of over 30 game phases. Source code is not publicly available due to the licensed nature of the original board game.",
-    linkData: [
-      ["https://junta-online.net/", "play"],
-    ],
-    techList: "[HTML4, JavaScript, Java, Spring, JDBC, Lombok, Flyway]"
-  },
-  {
-    title: "Yet Another Tower Defense Game",
-    text: "A two-player fantasy combat game on a 19x9 hex grid. Each side deploys swordsmen, an archer, a wizard and a ram, which march along three roads toward a central castle, fighting ranged and melee battles; whoever holds the castle after five turns wins. Play a friend or a computer opponent, with live updates over WebSockets. A built-in MCP server lets AI clients create, join and play games. Spring Boot backend.",
-    linkData: [
-      ["https://td.oglimmer.com/", "play"],
-      ["https://github.com/oglimmer/yatdg", "source code"],
-    ],
-    techList: "[Java, HTML5 Canvas, JavaScript, Maven, Docker, Kubernetes]"
-  },
-  {
     title: "Told you so!",
     text: "A web app to document predictions with tamper-proof timestamps, preserving evidence of your foresight. Write down what nobody believes yet; the server stores it with an unmodifiable creation date and returns a permanent link. Registered users also get the link by email and can AES-encrypt an entry so only they can read it until they reveal it. Built with Java, JSF and Bootstrap 5 on CouchDB, with sessions in Redis.",
     linkData: [
@@ -434,24 +490,6 @@ export const projects: Project[] = [
       ["https://github.com/oglimmer/toldyouso", "source code"],
     ],
     techList: "[Java, JSF, Bootstrap 5, CouchDB, Redis, Docker, Kubernetes]"
-  },
-  {
-    title: "Grid Game One",
-    text: "A hex-based, no-luck, kinda-turn-based strategy game for two players on a 10x10 hex board. Each of the 5 turns has a draft, deploy and combat/move phase; infantry, tanks, airborne, helicopters and artillery get fortify, move, support or bombard commands that resolve simultaneously. Play against a human, an OpenAI-driven AI, by email or in a tutorial. Spring Boot backend, WebSocket sync to an HTML5 canvas client.",
-    linkData: [
-      ["https://ggo.oglimmer.com/", "play"],
-      ["https://github.com/oglimmer/ggo", "source code"],
-    ],
-    techList: "[Java, Spring Boot, HTML5 Canvas, JavaScript, WebSocket, Maven, Docker]"
-  },
-  {
-    title: "Simple Card Game",
-    text: "A game of deduction and deception for 4 players, playable via email. Each player holds one card, draws a second every turn and must play one of the two; eight card types (Target, Spy, Fight, Protect, Replace, Change, High Val, Win) come from a 10-card stack. Moves are made with HTML-form buttons inside the email, a browser link, or a plain 'x-y-z' reply the server reads via IMAP or mbox. Java servlet app on Stripes.",
-    linkData: [
-      ["https://scg.oglimmer.com/", "play"],
-      ["https://github.com/oglimmer/scg", "source code"],
-    ],
-    techList: "[Java7, maven]"
   },
   {
     title: "SWLCG Deck Builder",
@@ -469,23 +507,6 @@ export const projects: Project[] = [
       ["https://github.com/oglimmer/deckbuilderswccg", "source code"],
     ],
     techList: "[HTML, jQuery, CouchDB, Groovy]"
-  },
-  {
-    title: "Online card game environment",
-    text: "Lets you play the SWCCG and SWLCG card games online in the browser. Players share a virtual table where they move, flip, rotate and highlight cards, shuffle and search decks, draw to hand and adjust counters, with SWLCG extras like the Balance of the Force and the Death Star dial. Decks come from the deck builders through a shared login. Java server using Java-WebSocket, Dojo Toolkit client, CouchDB storage.",
-    linkData: [
-      ["https://bcg.oglimmer.com/", "web"],
-      ["https://github.com/oglimmer/onlinecardgameassistance", "source code"],
-    ],
-    techList: "[HTML5 (Websockets via Java-WebSocket), Dojo Toolkit, CouchDB, Java/Groovy]"
-  },
-  {
-    title: "Shadowrun Crossfire",
-    text: "A simulator / trainer for the cooperative Shadowrun: Crossfire deck-building game. Runners pick a race (human, ork, troll, elf, dwarf) and a role (decker, face, street samurai, mage), buy cards from a market and fight obstacles in missions like Extraction and Dragon Fight. Console or Spring Boot web app over WebSocket. Source code is not publicly available due to the licensed nature of the original card game.",
-    linkData: [
-      ["https://www.youtube.com/watch?v=cnw0UfJFfiE", "demo video"],
-    ],
-    techList: "[Java8, maven, Lombok]"
   },
 ]
 

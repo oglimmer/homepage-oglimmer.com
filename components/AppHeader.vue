@@ -61,6 +61,7 @@ const mobileMenuOpen = ref(false)
 
 const navItems = [
   { to: '/', label: 'Home' },
+  { to: '/games', label: 'Games' },
   { to: '/projects', label: 'Projects' },
   { to: '/blog', label: 'Blog' },
   { to: '/k8s-portal', label: 'Cluster' },
