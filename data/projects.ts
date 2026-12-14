@@ -8,6 +8,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "End of the World - An Isometric Twin-Stick Shooter",
+    text: "Survive five waves of the undead in a ruined town, then take down the Rot King. Zombies split into minis, Skitters zigzag, Spitters fly and Brutes charge. Dash through danger, switch between five weapons, chain kills for up to 5x points and pick a perk between waves. Play with a controller, keyboard and mouse, or touch. Three.js and no build step. The monsters were made with AI: Seedream for concept art, Tripo for models and rigs, Blender for the weapons.",
+    linkData: [
+      ["https://oglimmer.github.io/end-of-the-world/", "play"],
+      ["https://github.com/oglimmer/end-of-the-world", "source code"]
+    ],
+    techList: "[Three.js, WebGL, JavaScript, TypeScript, HTML, AI, Seedream, Tripo, Blender, GitHub Pages]"
+  },
+  {
     title: "Citybuilder",
     text: "A card-based multiplayer board game in 3D. Each month players bid in auctions for building cards such as shops, restaurants or criminal businesses, place them on a shared city and collect rent that depends on the neighbouring lots. The richest player wins. Version 2 is a Go server that pushes each change over Server-Sent Events, and a Three.js client on a floating island with traffic, music and AI-made 3D models.",
     linkData: [
