@@ -3,19 +3,16 @@
     <!-- ============ HERO ============ -->
     <section class="flex min-h-[calc(100dvh-9rem)] flex-col justify-center py-16">
       <div class="max-w-3xl">
-        <p class="meta-label animate-thread-in">coding is the new knitting</p>
+        <p class="meta-label animate-thread-in"><span class="overwrite"><del>coding</del><ins>prompting</ins></span> is the new knitting</p>
         <h1 class="mt-5 font-display text-6xl font-semibold leading-[0.95] tracking-tight text-bone sm:text-7xl md:text-8xl animate-rise-in">
           <span class="hero-accent text-marigold-400">
             <span aria-hidden="true">{{ typedText }}<span class="type-cursor" :class="{ 'type-cursor-done': typingDone }" /></span>
             <span class="sr-only">{{ heroName }}</span>
           </span>
         </h1>
-        <p class="mt-7 max-w-xl text-lg leading-relaxed text-bone/70 animate-rise-in" style="animation-delay: 120ms;">
-          I lead software engineering teams, and I build useful apps plus small
-          web experiments for the pure joy of making things.
-        </p>
-        <p class="mt-6 font-mono text-sm text-marigold-400/60 animate-rise-in" style="animation-delay: 170ms;">
-          // This page intentionally left punny
+        <p class="mt-7 max-w-2xl text-lg leading-relaxed text-bone/70 animate-rise-in" style="animation-delay: 120ms;">
+          I lead software engineering teams and build useful apps and small
+          web experiments for the pure joy of making things. <span class="ai-shimmer">Nowadays, with AI.</span>
         </p>
         <div class="mt-9 flex flex-wrap items-center gap-4 animate-rise-in" style="animation-delay: 220ms;">
           <a href="#games" class="btn-primary">See the work <span aria-hidden="true">↓</span></a>

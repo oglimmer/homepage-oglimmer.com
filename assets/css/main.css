@@ -45,6 +45,36 @@
     @apply font-mono text-[11px] uppercase tracking-[0.22em] text-marigold-500;
   }
 
+  /* Hand-corrected word: old word struck out, new word scribbled above it. */
+  .overwrite {
+    @apply relative inline-block;
+  }
+  .overwrite del {
+    @apply opacity-50;
+    text-decoration: line-through 2px;
+  }
+  .overwrite ins {
+    @apply absolute bottom-[30%] left-1/2 whitespace-nowrap font-display text-base normal-case italic tracking-normal text-marigold-300 no-underline;
+    transform: translateX(-50%) rotate(-6deg);
+  }
+
+  /* "Nowadays, with AI.": italic marigold text with a slow light sweep. */
+  .ai-shimmer {
+    @apply whitespace-nowrap font-display italic text-transparent bg-clip-text;
+    background-image: linear-gradient(100deg, theme('colors.marigold.400') 40%, theme('colors.bone.DEFAULT') 50%, theme('colors.marigold.400') 60%);
+    background-size: 250% 100%;
+    background-position: 100% 0;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ai-shimmer {
+      animation: ai-shimmer 4s ease-in-out 1.2s infinite;
+    }
+  }
+  @keyframes ai-shimmer {
+    0%, 30% { background-position: 100% 0; }
+    100% { background-position: 0 0; }
+  }
+
   /* Solid raised surface (reads against the darker ink-900 page). */
   .surface {
     @apply rounded-2xl border border-bone/10 bg-ink-850;

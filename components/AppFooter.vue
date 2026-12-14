@@ -3,10 +3,10 @@
     <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-end sm:justify-between sm:px-8">
       <div>
         <p class="font-display text-lg text-bone">
-          coding is the new knitting
+          <span class="overwrite"><del>coding</del><ins>prompting</ins></span> is the new knitting
         </p>
         <p class="mt-1 font-mono text-xs text-bone/40">
-          &copy; {{ year }} Oliver Zimpasser
+          &copy; 1998&ndash;{{ year }} Oliver Zimpasser
         </p>
       </div>
 
