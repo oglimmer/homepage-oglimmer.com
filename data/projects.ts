@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Johnny Danger - A Pixel-Art Space Platformer",
+    image: "/images/games/johnny-danger.jpg",
+    text: "The ship drifts into a black hole. Run, jump, climb and shoot through 12 decks, rescue the stranded crew bots and defeat the Sentinel on the bridge. Each sector adds new tricks: stomp bounces, bomb jumps, double jumps and a dash. Rescued bots unlock suit upgrades, and medals reward clean and fast runs. Play with a keyboard, a controller or touch. Plain JavaScript with no dependencies, also as one offline HTML file. The pixel art was made with AI image generation.",
+    linkData: [
+      ["https://oglimmer.github.io/johnny-danger/", "play"],
+      ["https://github.com/oglimmer/johnny-danger", "source code"]
+    ],
+    techList: "[JavaScript, HTML, Canvas, Node.js, AI, GitHub Pages]"
+  },
+  {
     title: "End of the World - An Isometric Twin-Stick Shooter",
     image: "/images/games/end-of-the-world.jpg",
     text: "Survive five waves of the undead in a ruined town, then take down the Rot King. Zombies split into minis, Skitters zigzag, Spitters fly and Brutes charge. Dash through danger, switch between five weapons, chain kills for up to 5x points and pick a perk between waves. Play with a controller, keyboard and mouse, or touch. Three.js and no build step. The monsters were made with AI: Seedream for concept art, Tripo for models and rigs, Blender for the weapons.",
