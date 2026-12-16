@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Into Nowhere - A Scrolling Space Shooter",
+    image: "/images/games/into-nowhere.jpg",
+    text: "Fly eight minutes through a giant ship: the outer hull, up the riser, through the foundry, down the shaft and into the inner sanctum. Dodge charging Needles and the electric arcs between Weaver pairs. Every kill drops a coin. Spend them at supply docks on Rapid Fire, Long Shot, bombs or a Coin Magnet. At 7:00 the Warden waits. Play with a keyboard, a controller or touch. Plain JavaScript on a 2D canvas, also as one offline HTML file. The art was made with AI image generation.",
+    linkData: [
+      ["https://oglimmer.github.io/into-nowhere/", "play"],
+      ["https://github.com/oglimmer/into-nowhere", "source code"]
+    ],
+    techList: "[JavaScript, HTML, Canvas, Web Audio, Node.js, AI, GitHub Pages]"
+  },
+  {
     title: "Johnny Danger - A Pixel-Art Space Platformer",
     image: "/images/games/johnny-danger.jpg",
     text: "The ship drifts into a black hole. Run, jump, climb and shoot through 12 decks, rescue the stranded crew bots and defeat the Sentinel on the bridge. Each sector adds new tricks: stomp bounces, bomb jumps, double jumps and a dash. Rescued bots unlock suit upgrades, and medals reward clean and fast runs. Play with a keyboard, a controller or touch. Plain JavaScript with no dependencies, also as one offline HTML file. The pixel art was made with AI image generation.",
