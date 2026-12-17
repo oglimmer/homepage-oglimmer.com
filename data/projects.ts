@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Kickback - A Retro Brick Breaker",
+    image: "/images/games/kickback.jpg",
+    text: "Bounce the ball with your paddle and clear every brick across three levels. Silver bricks take five hits. Some bricks drop power-ups: Triple splits the ball, Breakthrough smashes through bricks, Auto-fire makes the paddle shoot, and Widen or Shrink change the paddle. You have three lives. Play with a keyboard, a mouse or touch. Plain JavaScript on a 2D canvas with no dependencies. The pixel art is drawn in code, so the whole game fits in one offline HTML file.",
+    linkData: [
+      ["https://oglimmer.github.io/kickback/", "play"],
+      ["https://github.com/oglimmer/kickback", "source code"]
+    ],
+    techList: "[JavaScript, HTML, Canvas, Web Audio, Node.js, GitHub Pages]"
+  },
+  {
     title: "Into Nowhere - A Scrolling Space Shooter",
     image: "/images/games/into-nowhere.jpg",
     text: "Fly eight minutes through a giant ship: the outer hull, up the riser, through the foundry, down the shaft and into the inner sanctum. Dodge charging Needles and the electric arcs between Weaver pairs. Every kill drops a coin. Spend them at supply docks on Rapid Fire, Long Shot, bombs or a Coin Magnet. At 7:00 the Warden waits. Play with a keyboard, a controller or touch. Plain JavaScript on a 2D canvas, also as one offline HTML file. The art was made with AI image generation.",
