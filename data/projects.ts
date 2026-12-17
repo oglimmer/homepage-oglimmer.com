@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Mossvale - A Multiplayer Forest Hunt",
+    image: "/images/games/mossvale.jpg",
+    text: "Explore an isometric low-poly forest together with other players in the browser. Start at the lodge with an Oak Stick and follow four quests from Mira, Fen and Orin. Hunt Sprout Slimes and Briar Boars, light the sunstones and defeat the Crystal Sentinel in Crystal Hollow. Earn the Dawnblade, Reed Spear and Ember Axe, learn the Sunburst spell and become High Warden. Step out of red circles before monsters strike. Play with a keyboard, a mouse or touch. A Go server runs the world at 20 ticks per second, and Three.js renders meshes built in Blender.",
+    linkData: [
+      ["https://fantasy.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/browser-mmo", "source code"]
+    ],
+    techList: "[Go, JavaScript, Three.js, WebGL, WebSocket, Blender, Python]"
+  },
+  {
     title: "Kickback - A Retro Brick Breaker",
     image: "/images/games/kickback.jpg",
     text: "Bounce the ball with your paddle and clear every brick across three levels. Silver bricks take five hits. Some bricks drop power-ups: Triple splits the ball, Breakthrough smashes through bricks, Auto-fire makes the paddle shoot, and Widen or Shrink change the paddle. You have three lives. Play with a keyboard, a mouse or touch. Plain JavaScript on a 2D canvas with no dependencies. The pixel art is drawn in code, so the whole game fits in one offline HTML file.",
