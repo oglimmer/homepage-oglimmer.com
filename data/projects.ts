@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Morton Saves the World",
+    image: "/images/games/morton.jpg",
+    text: "In 1945 a British explorer crash-lands in the Amazon. Run, jump, climb and crawl through a pixel-art platformer in the browser, from the Monglo Temple and an Egyptian pyramid to Falkenstein Castle and a missile base aimed at London. Outrun the boulder, duck under dart traps, time the lasers, stun guards and blow cracked walls with dynamite. Free three captured airmen and poke every red relay to stop the launch. Four chapters of eight rooms each, with checkpoints, limited bullets and TNT. Play with a keyboard, a gamepad or touch. No build step: plain JavaScript, two canvases and synthesized Web Audio.",
+    linkData: [
+      ["https://oglimmer.github.io/morton-saves-the-world/", "play"],
+      ["https://github.com/oglimmer/morton-saves-the-world", "source code"]
+    ],
+    techList: "[JavaScript, Canvas, Web Audio]"
+  },
+  {
     title: "Warriors - Operation Iron Dawn",
     image: "/images/games/warriors.jpg",
     text: "Fight through eight missions of a pixel-art run-and-gun in the browser, alone or in online co-op with a friend. Clear each wave, push on to the next checkpoint and take down a boss at the end of every mission. Roll through bullets, throw grenades over barricades, capture jeeps and tanks, free prisoners and stack special weapons up to rank three. In co-op you share lives, charge your partner's grenades and cover each other back to back. Play with a keyboard and mouse, a gamepad or touch. A Node.js server runs the shared world at 60 ticks per second over WebSocket.",
