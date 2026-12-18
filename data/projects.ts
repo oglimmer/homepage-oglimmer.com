@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Warriors - Operation Iron Dawn",
+    image: "/images/games/warriors.jpg",
+    text: "Fight through eight missions of a pixel-art run-and-gun in the browser, alone or in online co-op with a friend. Clear each wave, push on to the next checkpoint and take down a boss at the end of every mission. Roll through bullets, throw grenades over barricades, capture jeeps and tanks, free prisoners and stack special weapons up to rank three. In co-op you share lives, charge your partner's grenades and cover each other back to back. Play with a keyboard and mouse, a gamepad or touch. A Node.js server runs the shared world at 60 ticks per second over WebSocket.",
+    linkData: [
+      ["https://warriors.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/warriors", "source code"]
+    ],
+    techList: "[JavaScript, Node.js, Canvas, WebSocket, Playwright]"
+  },
+  {
     title: "Mossvale - A Multiplayer Forest Hunt",
     image: "/images/games/mossvale.jpg",
     text: "Explore an isometric low-poly forest together with other players in the browser. Start at the lodge with an Oak Stick and follow four quests from Mira, Fen and Orin. Hunt Sprout Slimes and Briar Boars, light the sunstones and defeat the Crystal Sentinel in Crystal Hollow. Earn the Dawnblade, Reed Spear and Ember Axe, learn the Sunburst spell and become High Warden. Step out of red circles before monsters strike. Play with a keyboard, a mouse or touch. A Go server runs the world at 20 ticks per second, and Three.js renders meshes built in Blender.",
