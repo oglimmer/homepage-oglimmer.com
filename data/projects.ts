@@ -168,11 +168,11 @@ export const games: Project[] = [
   {
     title: "Junta Online",
     image: "/images/games/junta-online.jpg",
-    text: "A classic board game played asynchronously via email: players take roles in the government of a banana republic and compete through elections, budgets, assassinations and putsches. Each turn emails the next player, who can also message others. Built with Spring Boot, JSP and a state machine of over 30 game phases. Source code is not publicly available due to the licensed nature of the original board game.",
+    text: "Lead a powerful family in a banana republic, in a browser game for 4 to 7 players based on the classic board game. Vote on the budget, pay bribes, plot assassinations and take power with a coup, fought district by district on a map of the capital with 3D landmarks. The family with the most money in its Swiss bank account wins. Play at your own pace: each player gets a private link by email, and there is a chat for secret deals. New games need a passcode. Rebuilt from an old Spring Boot and JSP app as a Go server with a React client. Source code is not publicly available due to the licensed nature of the original board game.",
     linkData: [
-      ["https://junta-online.net/", "play"],
+      ["https://www.junta-online.net/", "play"],
     ],
-    techList: "[HTML4, JavaScript, Java, Spring, JDBC, Lombok, Flyway]"
+    techList: "[Go, PostgreSQL, React, TypeScript, Vite, Three.js, WebGL, OpenAPI, Playwright, Docker, Helm, Kubernetes]"
   },
   {
     title: "Yet Another Tower Defense Game",
