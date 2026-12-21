@@ -168,7 +168,7 @@ export const games: Project[] = [
   {
     title: "Junta Online",
     image: "/images/games/junta-online.jpg",
-    text: "Lead a powerful family in a banana republic, in a browser game for 4 to 7 players based on the classic board game. Vote on the budget, pay bribes, plot assassinations and take power with a coup, fought district by district on a map of the capital with 3D landmarks. The family with the most money in its Swiss bank account wins. Play at your own pace: each player gets a private link by email, and there is a chat for secret deals. New games need a passcode. Rebuilt from an old Spring Boot and JSP app as a Go server with a React client. Source code is not publicly available due to the licensed nature of the original board game.",
+    text: "Lead a powerful family in a banana republic, in a browser game for 4 to 7 players based on the classic board game. Vote on the budget, pay bribes, plot assassinations and take power with a coup, fought district by district on a map of the capital with 3D landmarks. The family with the most money in its Swiss bank account wins. Play at your own pace: each player gets a private link by email, and there is a chat for secret deals. You need a passcode to start a new game.",
     linkData: [
       ["https://www.junta-online.net/", "play"],
     ],
