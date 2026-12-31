@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Task Force 64 - A Commodore 64 Strategy Game",
+    image: "/images/games/task-force-64.jpg",
+    text: "Command an aircraft carrier group in a strategy game written for the Commodore 64, playable in the browser. Pick one of three missions: escort tankers through a strait, attack, or defend an island. Buy jets, destroyers and helicopters, then choose a route or plot your own. Hide or show yourself, fire first or wait: radar sees far but gives you away, storms and the night hide you, and one wrong shot can hit civilians. Play with the keyboard, the mouse or touch, in English and German. The game is written in C and assembly, and a tiny C64 emulator in plain JavaScript runs it on the web page. The pictures were made with AI image generation.",
+    linkData: [
+      ["https://task-force-64.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/task-force-64", "source code"]
+    ],
+    techList: "[C, Assembly, Commodore 64, JavaScript, Canvas, Web Audio, Python, AI]"
+  },
+  {
     title: "Die Magie - A Commodore 64 Text Adventure",
     image: "/images/games/die-magie.jpg",
     text: "Something took the magic away, and the world goes grey. Walk into the forest and bring it back in a text adventure written for the Commodore 64, playable in the browser. Pick one of three heroes and type commands like TAKE AXE or TALK TO WITCH. Explore 20 places, each with its own picture, solve puzzles, cast spells and fight with dice. Find the three shards, open the Thorn Tower and face the Hollow King. Your last choice leads to one of two endings. In English and German, with saved games. The game is written in C and assembly, and a tiny C64 emulator in plain JavaScript runs it on the web page. The pictures were made with AI image generation.",
