@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Die Magie - A Commodore 64 Text Adventure",
+    image: "/images/games/die-magie.jpg",
+    text: "Something took the magic away, and the world goes grey. Walk into the forest and bring it back in a text adventure written for the Commodore 64, playable in the browser. Pick one of three heroes and type commands like TAKE AXE or TALK TO WITCH. Explore 20 places, each with its own picture, solve puzzles, cast spells and fight with dice. Find the three shards, open the Thorn Tower and face the Hollow King. Your last choice leads to one of two endings. In English and German, with saved games. The game is written in C and assembly, and a tiny C64 emulator in plain JavaScript runs it on the web page. The pictures were made with AI image generation.",
+    linkData: [
+      ["https://die-magie.oglimmer.com/", "play"],
+      ["https://github.com/oglimmer/die-magie", "source code"]
+    ],
+    techList: "[C, Assembly, Commodore 64, JavaScript, Canvas, Web Audio, Python, AI]"
+  },
+  {
     title: "Morton Saves the World",
     image: "/images/games/morton.jpg",
     text: "In 1945 a British explorer crash-lands in the Amazon. Run, jump, climb and crawl through a pixel-art platformer in the browser, from the Monglo Temple and an Egyptian pyramid to Falkenstein Castle and a missile base aimed at London. Outrun the boulder, duck under dart traps, time the lasers, stun guards and blow cracked walls with dynamite. Free three captured airmen and poke every red relay to stop the launch. Four chapters of eight rooms each, with checkpoints, limited bullets and TNT. Play with a keyboard, a gamepad or touch. No build step: plain JavaScript, two canvases and synthesized Web Audio.",
