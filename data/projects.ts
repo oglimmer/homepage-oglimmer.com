@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "The Bunker",
+    image: "/images/games/the-bunker.jpg",
+    text: "Dig a home under your house before the world ends, in a pixel-art game for the browser. Buy one load of cement, then dig, build stairs and add rooms. Nuclear war begins when your first room is finished. After that, go up to the ruined city for seeds, parts and lumber, and fight off looters with a shotgun. Turn plain rooms into a farm, a water distillery, a kitchen or a research lab, and build spring guns to survive a raid. Then rescue Rose in a side-scrolling run and bring home a DVD for movie night. Play with the keyboard and mouse or touch, with progress saved in the browser. The game is plain JavaScript on a 2D canvas. The background pictures were made with AI image generation.",
+    linkData: [
+      ["https://oglimmer.github.io/the-bunker/", "play"],
+      ["https://github.com/oglimmer/the-bunker", "source code"]
+    ],
+    techList: "[JavaScript, Canvas, HTML, CSS, Playwright, AI]"
+  },
+  {
     title: "Task Force 64 - A Commodore 64 Strategy Game",
     image: "/images/games/task-force-64.jpg",
     text: "Command an aircraft carrier group in a strategy game written for the Commodore 64, playable in the browser. Pick one of three missions: escort tankers through a strait, attack, or defend an island. Buy jets, destroyers and helicopters, then choose a route or plot your own. Hide or show yourself, fire first or wait: radar sees far but gives you away, storms and the night hide you, and one wrong shot can hit civilians. Play with the keyboard, the mouse or touch, in English and German. The game is written in C and assembly, and a tiny C64 emulator in plain JavaScript runs it on the web page. The pictures were made with AI image generation.",
