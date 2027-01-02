@@ -10,6 +10,16 @@ export interface Project {
 
 export const games: Project[] = [
   {
+    title: "Shadowrun Crossfire",
+    image: "/images/games/shadowrun-crossfire.jpg",
+    text: "Lead a crew of shadowrunners through the cooperative deck-building card game, in the browser. Play alone with several runners or invite friends with a link. Pick a race and a role for each runner, play cards to break down obstacles, and spend your Nuyen on better cards at the Black Market. Choose from six missions, from a snack run at the Stuffer Shack to a dragon fight. A guided tutorial teaches the rules. You need a passcode to create a game or start the tutorial, but anyone with a link can join or watch. A Go server holds all the rules and streams each move to a Vue client, and running games survive a restart. The briefing videos were made with AI. The source code is not public, because the original card game is licensed.",
+    linkData: [
+      ["https://crossfire.oglimmer.com/", "play"],
+      ["https://www.youtube.com/watch?v=cnw0UfJFfiE", "video of the old Java version"],
+    ],
+    techList: "[Go, PostgreSQL, Vue, TypeScript, Pinia, Vite, Playwright, AI, Docker, Helm, Kubernetes]"
+  },
+  {
     title: "The Bunker",
     image: "/images/games/the-bunker.jpg",
     text: "Dig a home under your house before the world ends, in a pixel-art game for the browser. Buy one load of cement, then dig, build stairs and add rooms. Nuclear war begins when your first room is finished. After that, go up to the ruined city for seeds, parts and lumber, and fight off looters with a shotgun. Turn plain rooms into a farm, a water distillery, a kitchen or a research lab, and build spring guns to survive a raid. Then rescue Rose in a side-scrolling run and bring home a DVD for movie night. Play with the keyboard and mouse or touch, with progress saved in the browser. The game is plain JavaScript on a 2D canvas. The background pictures were made with AI image generation.",
@@ -243,15 +253,6 @@ export const games: Project[] = [
       ["https://github.com/oglimmer/onlinecardgameassistance", "source code"],
     ],
     techList: "[HTML5 (Websockets via Java-WebSocket), Dojo Toolkit, CouchDB, Java/Groovy]"
-  },
-  {
-    title: "Shadowrun Crossfire",
-    image: "/images/games/shadowrun-crossfire.jpg",
-    text: "A simulator / trainer for the cooperative Shadowrun: Crossfire deck-building game. Runners pick a race (human, ork, troll, elf, dwarf) and a role (decker, face, street samurai, mage), buy cards from a market and fight obstacles in missions like Extraction and Dragon Fight. Console or Spring Boot web app over WebSocket. Source code is not publicly available due to the licensed nature of the original card game.",
-    linkData: [
-      ["https://www.youtube.com/watch?v=cnw0UfJFfiE", "demo video"],
-    ],
-    techList: "[Java8, maven, Lombok]"
   },
 ]
 
